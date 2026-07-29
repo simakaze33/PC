@@ -1,0 +1,1962 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>OS・Windowsとは？</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family:"Yu Gothic","Meiryo",sans-serif;
+    background:#f3f5f7;
+    color:#222;
+    line-height:1.9;
+}
+
+header{
+    background:linear-gradient(90deg,#0067b8,#42a5f5);
+    color:white;
+    text-align:center;
+    padding:45px 20px;
+}
+
+header h1{
+    margin:0;
+    font-size:40px;
+}
+
+header p{
+    font-size:18px;
+}
+
+.container{
+    width:92%;
+    max-width:1200px;
+    margin:auto;
+    padding:30px 0;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    padding:28px;
+    margin-bottom:28px;
+    box-shadow:0 4px 12px rgba(0,0,0,.12);
+}
+
+.card h2{
+    color:#0067b8;
+    border-left:8px solid #0078d4;
+    padding-left:15px;
+}
+
+.card h3{
+    color:#1565c0;
+    margin-top:28px;
+}
+
+.big{
+    font-size:22px;
+    font-weight:bold;
+}
+
+.point{
+    background:#e3f2fd;
+    border-left:6px solid #2196f3;
+    padding:18px;
+    margin:20px 0;
+    border-radius:8px;
+}
+
+.note{
+    background:#fff8dc;
+    border-left:6px solid #ff9800;
+    padding:18px;
+    margin:20px 0;
+    border-radius:8px;
+}
+
+.warning{
+    background:#ffebee;
+    border-left:6px solid #f44336;
+    padding:18px;
+    margin:20px 0;
+    border-radius:8px;
+}
+
+.good{
+    background:#e8f5e9;
+    border-left:6px solid #4caf50;
+    padding:18px;
+    margin:20px 0;
+    border-radius:8px;
+}
+
+.example{
+    background:#f5f5f5;
+    border:1px solid #ddd;
+    padding:18px;
+    margin:20px 0;
+    border-radius:8px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin:20px 0;
+}
+
+th{
+    background:#1565c0;
+    color:white;
+    padding:13px;
+}
+
+td{
+    border:1px solid #ddd;
+    padding:13px;
+    vertical-align:top;
+}
+
+.diagram{
+    background:#fafafa;
+    border:2px solid #ddd;
+    border-radius:15px;
+    padding:25px;
+    text-align:center;
+}
+
+.box{
+    background:white;
+    border:2px solid #90caf9;
+    border-radius:10px;
+    padding:18px;
+    margin:12px auto;
+    max-width:650px;
+}
+
+.windows{
+    background:#0078d4;
+    color:white;
+    border-radius:12px;
+    padding:25px;
+    max-width:650px;
+    margin:15px auto;
+}
+
+.color-policy{
+    background:#f5f5f5;
+    border:3px solid #455a64;
+    border-radius:15px;
+    padding:25px;
+}
+
+footer{
+    text-align:center;
+    background:#0067b8;
+    color:white;
+    padding:25px;
+    margin-top:40px;
+}
+
+@media(max-width:700px){
+
+    header h1{
+        font-size:30px;
+    }
+
+    .card{
+        padding:20px;
+    }
+
+    table{
+        font-size:14px;
+    }
+
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<header>
+
+<h1>OS（Windows）って何？</h1>
+
+<p>
+PCを動かすための「基本ソフト」
+</p>
+
+</header>
+
+
+<div class="container">
+
+
+<!-- 基本 -->
+
+<div class="card">
+
+<h2>まず、OSを一言でいうと？</h2>
+
+<p class="big">
+
+OSは、
+
+<strong>PCを動かすための一番基本となるソフトウェア</strong>
+
+です。
+
+</p>
+
+<p>
+
+OSは、
+
+<strong>Operating System（オペレーティング・システム）</strong>
+
+の略です。
+
+</p>
+
+<p>
+
+「オーエス」と読みます。
+
+</p>
+
+<div class="point">
+
+<strong>
+
+OS ＝ PCと人間、そしてアプリをつなぐ「司令塔」
+
+</strong>
+
+</div>
+
+</div>
+
+
+<!-- スマホ -->
+
+<div class="card">
+
+<h2>スマートフォンにもOSがある</h2>
+
+<p>
+
+OSはPCだけのものではありません。
+
+</p>
+
+<table>
+
+<tr>
+<th>機械</th>
+<th>代表的なOS</th>
+</tr>
+
+<tr>
+<td>Windows PC</td>
+<td>Windows</td>
+</tr>
+
+<tr>
+<td>Mac</td>
+<td>macOS</td>
+</tr>
+
+<tr>
+<td>iPhone</td>
+<td>iOS</td>
+</tr>
+
+<tr>
+<td>Androidスマートフォン</td>
+<td>Android</td>
+</tr>
+
+</table>
+
+<div class="example">
+
+例えばスマートフォンで、
+
+「写真を見る」
+
+「YouTubeを見る」
+
+「ゲームをする」
+
+といった操作ができるのも、
+
+OSがスマートフォン全体を管理しているからです。
+
+</div>
+
+</div>
+
+
+<!-- OSなし -->
+
+<div class="card">
+
+<h2>OSがないとどうなる？</h2>
+
+<p>
+
+PCには、
+
+CPU・RAM・SSD・GPUなどの部品があります。
+
+</p>
+
+<p>
+
+しかし、
+
+それだけでは人間が簡単に操作できるPCにはなりません。
+
+</p>
+
+<div class="diagram">
+
+<div class="box">
+
+<strong>人間</strong>
+
+<br>
+
+「ゲームを起動したい」
+
+</div>
+
+<div>↓</div>
+
+<div class="windows">
+
+<strong>Windows</strong>
+
+<br>
+
+人間の指示を受け取る
+
+<br>
+
+↓
+
+<br>
+
+必要な部品を動かす
+
+</div>
+
+<div>↓</div>
+
+<div class="box">
+
+<strong>CPU・GPU・RAM・SSDなど</strong>
+
+<br>
+
+実際に処理する
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- Windows -->
+
+<div class="card">
+
+<h2>Windowsって何？</h2>
+
+<p>
+
+<strong>Windows</strong>
+
+は、
+
+Microsoft（マイクロソフト）が作っているOSです。
+
+</p>
+
+<p>
+
+世界中のPCで広く使われています。
+
+</p>
+
+<div class="windows">
+
+<h2 style="color:white;border:0;padding:0;">
+
+Microsoft Windows
+
+</h2>
+
+<p>
+
+PCを操作するためのOS
+
+</p>
+
+</div>
+
+</div>
+
+
+<!-- 役割 -->
+
+<div class="card">
+
+<h2>Windowsには何をしてもらっている？</h2>
+
+<p>
+
+実は、
+
+PCを使っている間、
+
+Windowsは裏側で大量の仕事をしています。
+
+</p>
+
+<ul>
+
+<li>キーボード入力を受け取る</li>
+
+<li>マウス操作を受け取る</li>
+
+<li>画面を表示する</li>
+
+<li>ファイルを管理する</li>
+
+<li>アプリを起動する</li>
+
+<li>メモリを管理する</li>
+
+<li>CPUを使う処理を管理する</li>
+
+<li>GPUを利用するアプリを管理する</li>
+
+<li>USB機器を認識する</li>
+
+<li>ネットワークを管理する</li>
+
+<li>プリンターなどの周辺機器を管理する</li>
+
+<li>セキュリティを管理する</li>
+
+</ul>
+
+<div class="point">
+
+<strong>
+
+Windowsは、
+
+PCの「管理人」のような存在です。
+
+</strong>
+
+</div>
+
+</div>
+
+
+<!-- アプリ -->
+
+<div class="card">
+
+<h2>Windowsとアプリは別物</h2>
+
+<p>
+
+ここは初心者が混乱しやすいところです。
+
+</p>
+
+<table>
+
+<tr>
+<th>種類</th>
+<th>役割</th>
+</tr>
+
+<tr>
+<td>Windows</td>
+<td>PC全体を管理する</td>
+</tr>
+
+<tr>
+<td>Blender</td>
+<td>3DCGを作る</td>
+</tr>
+
+<tr>
+<td>ゲーム</td>
+<td>ゲームを遊ぶ</td>
+</tr>
+
+<tr>
+<td>Chrome</td>
+<td>インターネットを見る</td>
+</tr>
+
+<tr>
+<td>動画編集ソフト</td>
+<td>動画を編集する</td>
+</tr>
+
+</table>
+
+<div class="example">
+
+<strong>
+
+Windowsが「家」なら、
+
+アプリは「家の中で使う道具」
+
+と考えると分かりやすいです。
+
+</strong>
+
+</div>
+
+</div>
+
+
+<!-- Windows 11 -->
+
+<div class="card">
+
+<h2>今回使うのはWindows 11</h2>
+
+<p>
+
+現在の自作PCでは、
+
+<strong>Windows 11</strong>
+
+を使用します。
+
+</p>
+
+<p>
+
+Windows 11は、
+
+Microsoftの現在のWindows世代です。
+
+</p>
+
+<div class="good">
+
+<strong>
+
+今回の採用：
+
+<br><br>
+
+Windows 11 Home
+
+</strong>
+
+</div>
+
+</div>
+
+
+<!-- Home Pro -->
+
+<div class="card">
+
+<h2>Windows 11 HomeとProの違い</h2>
+
+<p>
+
+Windows 11には、
+
+いくつかのエディションがあります。
+
+</p>
+
+<table>
+
+<tr>
+<th>項目</th>
+<th>Home</th>
+<th>Pro</th>
+</tr>
+
+<tr>
+<td>一般的なPC利用</td>
+<td>○</td>
+<td>○</td>
+</tr>
+
+<tr>
+<td>ゲーム</td>
+<td>○</td>
+<td>○</td>
+</tr>
+
+<tr>
+<td>3DCG</td>
+<td>○</td>
+<td>○</td>
+</tr>
+
+<tr>
+<td>動画編集</td>
+<td>○</td>
+<td>○</td>
+</tr>
+
+<tr>
+<td>AI関連</td>
+<td>○</td>
+<td>○</td>
+</tr>
+
+<tr>
+<td>BitLockerなどの高度な機能</td>
+<td>一部制限</td>
+<td>○</td>
+</tr>
+
+<tr>
+<td>リモートデスクトップのホスト機能</td>
+<td>制限あり</td>
+<td>○</td>
+</tr>
+
+<tr>
+<td>企業向け管理機能</td>
+<td>少ない</td>
+<td>多い</td>
+</tr>
+
+</table>
+
+<div class="good">
+
+今回の
+
+<strong>3DCG・ゲーム制作・動画編集・AI</strong>
+
+という用途なら、
+
+<strong>Windows 11 Homeでも基本的な作業は十分可能</strong>
+
+です。
+
+</div>
+
+</div>
+
+
+<!-- Pro -->
+
+<div class="card">
+
+<h2>では、Windows 11 Proは必要？</h2>
+
+<p>
+
+Proは、
+
+「HomeよりPCが速くなるWindows」
+
+という意味ではありません。
+
+</p>
+
+<p>
+
+主に、
+
+<strong>仕事・企業・高度な管理・特定の機能</strong>
+
+を必要とする人向けです。
+
+</p>
+
+<div class="note">
+
+将来的にPCを本格的なサーバーとして運用したり、
+
+高度なWindows管理機能が必要になった場合は、
+
+Proを検討する価値があります。
+
+</div>
+
+</div>
+
+
+<!-- ライセンス -->
+
+<div class="card">
+
+<h2>Windowsには「ライセンス」がある</h2>
+
+<p>
+
+Windowsは、
+
+単純にソフトをインストールすれば終わり、
+
+というものではありません。
+
+</p>
+
+<p>
+
+正規のWindowsを使うためには、
+
+<strong>ライセンス</strong>
+
+が必要です。
+
+</p>
+
+<div class="example">
+
+ライセンスとは簡単にいうと、
+
+<strong>
+
+「このWindowsを正式に使用する権利」
+
+</strong>
+
+です。
+
+</div>
+
+</div>
+
+
+<!-- プロダクトキー -->
+
+<div class="card">
+
+<h2>プロダクトキーって何？</h2>
+
+<p>
+
+Windowsを購入すると、
+
+<strong>プロダクトキー</strong>
+
+が付属する場合があります。
+
+</p>
+
+<p>
+
+25文字の英数字で構成される、
+
+Windowsのライセンス認証に使うコードです。
+
+</p>
+
+<div class="point">
+
+<strong>
+
+プロダクトキー
+
+＝
+
+Windowsを正式に使用するための認証コード
+
+</strong>
+
+</div>
+
+<div class="warning">
+
+プロダクトキーは重要な情報なので、
+
+他人に公開したり、
+
+写真をインターネットへアップロードしたりしないようにします。
+
+</div>
+
+</div>
+
+
+<!-- 認証 -->
+
+<div class="card">
+
+<h2>Windowsの「認証」って何？</h2>
+
+<p>
+
+Windowsをインストールした後、
+
+Microsoftが
+
+「このWindowsは正規のライセンスで使用されています」
+
+と確認する仕組みがあります。
+
+</p>
+
+<p>
+
+これを、
+
+<strong>ライセンス認証</strong>
+
+といいます。
+
+</p>
+
+<div class="diagram">
+
+<div class="box">
+
+Windowsをインストール
+
+</div>
+
+<div>↓</div>
+
+<div class="box">
+
+ライセンス情報を確認
+
+</div>
+
+<div>↓</div>
+
+<div class="box">
+
+<strong>認証</strong>
+
+</div>
+
+<div>↓</div>
+
+<div class="good">
+
+Windowsを正式に使用
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- パッケージ -->
+
+<div class="card">
+
+<h2>パッケージ版って何？</h2>
+
+<p>
+
+Windowsには、
+
+<strong>パッケージ版</strong>
+
+があります。
+
+</p>
+
+<p>
+
+箱に入った状態などで販売されている、
+
+一般的なWindowsの製品です。
+
+</p>
+
+<div class="good">
+
+<strong>
+
+自作PCでは、
+
+パーツとは別にWindowsを購入して
+
+インストールする方法が分かりやすいです。
+
+</strong>
+
+</div>
+
+</div>
+
+
+<!-- DSP -->
+
+<div class="card">
+
+<h2>DSP版って何？</h2>
+
+<p>
+
+<strong>DSP</strong>
+
+は、
+
+Windowsの販売形態の一つです。
+
+</p>
+
+<p>
+
+一般的なパッケージ版とは、
+
+ライセンスの扱いなどが異なります。
+
+</p>
+
+<div class="warning">
+
+<strong>
+
+「DSP版だから性能が低い」
+
+という意味ではありません。
+
+</strong>
+
+</div>
+
+<p>
+
+Windowsそのものの性能が低くなるわけではなく、
+
+<strong>ライセンスの条件が重要</strong>
+
+です。
+
+</p>
+
+</div>
+
+
+<!-- パッケージ vs DSP -->
+
+<div class="card">
+
+<h2>パッケージ版とDSP版の違い</h2>
+
+<table>
+
+<tr>
+<th>項目</th>
+<th>パッケージ版</th>
+<th>DSP版</th>
+</tr>
+
+<tr>
+<td>Windows自体の性能</td>
+<td>基本的に同じ</td>
+<td>基本的に同じ</td>
+</tr>
+
+<tr>
+<td>購入方法</td>
+<td>単体で購入可能</td>
+<td>販売形態・条件に注意</td>
+</tr>
+
+<tr>
+<td>ライセンス条件</td>
+<td>比較的分かりやすい</td>
+<td>条件を確認する必要がある</td>
+</tr>
+
+<tr>
+<td>自作PC初心者</td>
+<td>分かりやすい</td>
+<td>購入条件を確認する</td>
+</tr>
+
+</table>
+
+<div class="note">
+
+今回のPCでは、
+
+<strong>Windowsのライセンス条件を確認してから購入する</strong>
+
+ことが重要です。
+
+</div>
+
+</div>
+
+
+<!-- マザーボード -->
+
+<div class="card">
+
+<h2>Windowsとマザーボードの関係</h2>
+
+<p>
+
+Windowsのライセンスについて、
+
+よく
+
+「Windowsはマザーボードに紐付く」
+
+と説明されることがあります。
+
+</p>
+
+<p>
+
+ただし、
+
+ライセンスの種類によって扱いが異なるため、
+
+<strong>
+
+「マザーボードを交換したら必ずWindowsを買い直す」
+
+と単純に考えるのは正確ではありません。
+
+</strong>
+
+</p>
+
+<div class="point">
+
+<strong>
+
+Windowsのライセンスは、
+
+「どの種類のライセンスを購入したか」
+
+が重要です。
+
+</strong>
+
+</div>
+
+</div>
+
+
+<!-- SSD -->
+
+<div class="card">
+
+<h2>Windowsはどこに入れる？</h2>
+
+<p>
+
+今回のPCでは、
+
+<strong>NVMe SSD</strong>
+
+にWindowsをインストールします。
+
+</p>
+
+<div class="diagram">
+
+<div class="box">
+
+<strong>NVMe SSD 1TB</strong>
+
+<br>
+
+Windows
+
+<br>
+
+アプリ
+
+<br>
+
+ゲーム
+
+<br>
+
+作業データ
+
+</div>
+
+</div>
+
+<p>
+
+SSDはHDDより高速なので、
+
+Windowsの起動やアプリの読み込みを高速化できます。
+
+</p>
+
+</div>
+
+
+<!-- 起動 -->
+
+<div class="card">
+
+<h2>PCの電源を入れると何が起こる？</h2>
+
+<ol>
+
+<li>電源ボタンを押す</li>
+
+<li>マザーボードがPCの部品を確認する</li>
+
+<li>SSDなどからWindowsを読み込む</li>
+
+<li>Windowsが起動する</li>
+
+<li>デスクトップが表示される</li>
+
+</ol>
+
+<div class="point">
+
+<strong>
+
+電源ボタンを押してすぐデスクトップが出てくる裏側では、
+
+PCがたくさんの処理を行っています。
+
+</strong>
+
+</div>
+
+</div>
+
+
+<!-- ドライバー -->
+
+<div class="card">
+
+<h2>ドライバーって何？</h2>
+
+<p>
+
+WindowsがPCの部品を使うには、
+
+<strong>ドライバー</strong>
+
+というソフトウェアが必要になることがあります。
+
+</p>
+
+<p>
+
+例えば、
+
+GPU・プリンター・Wi-Fi・オーディオなどです。
+
+</p>
+
+<div class="example">
+
+ドライバーは、
+
+<strong>
+
+「Windowsにこの機械の使い方を教える説明書」
+
+</strong>
+
+のようなものです。
+
+</div>
+
+<p>
+
+特にGPUでは、
+
+<strong>NVIDIAのグラフィックドライバー</strong>
+
+などをインストールします。
+
+</p>
+
+</div>
+
+
+<!-- Windows Update -->
+
+<div class="card">
+
+<h2>Windows Updateって何？</h2>
+
+<p>
+
+Windowsは、
+
+発売されたときの状態からずっと変わらないわけではありません。
+
+</p>
+
+<p>
+
+Microsoftから、
+
+<strong>アップデート</strong>
+
+が配信されます。
+
+</p>
+
+<ul>
+
+<li>セキュリティ修正</li>
+
+<li>不具合の修正</li>
+
+<li>機能追加</li>
+
+<li>ドライバー関連の更新</li>
+
+<li>システムの改善</li>
+
+</ul>
+
+<div class="good">
+
+<strong>
+
+Windows Updateは、
+
+基本的に最新の状態に保つことが重要です。
+
+</strong>
+
+</div>
+
+</div>
+
+
+<!-- セキュリティ -->
+
+<div class="card">
+
+<h2>Windowsにはセキュリティ機能もある</h2>
+
+<p>
+
+Windowsには、
+
+<strong>Windows セキュリティ</strong>
+
+などの機能があります。
+
+</p>
+
+<p>
+
+ウイルスや危険なソフトウェアなどから、
+
+PCを守るための仕組みが用意されています。
+
+</p>
+
+<div class="point">
+
+<strong>
+
+OSは「PCを動かす」だけではなく、
+
+「PCを安全に使う」ためにも重要です。
+
+</strong>
+
+</div>
+
+</div>
+
+
+<!-- Microsoft Account -->
+
+<div class="card">
+
+<h2>Microsoftアカウントって何？</h2>
+
+<p>
+
+Microsoftが提供するオンラインアカウントです。
+
+</p>
+
+<p>
+
+Windowsでは、
+
+Microsoftアカウントを使って、
+
+さまざまなMicrosoftサービスを利用できます。
+
+</p>
+
+<ul>
+
+<li>Microsoft Store</li>
+
+<li>OneDrive</li>
+
+<li>Microsoft 365</li>
+
+<li>Windowsの一部機能</li>
+
+<li>その他Microsoftサービス</li>
+
+</ul>
+
+<div class="note">
+
+Microsoftアカウントのパスワードや認証情報は、
+
+他人に教えないようにします。
+
+</div>
+
+</div>
+
+
+<!-- Windows 11 Home -->
+
+<div class="card">
+
+<h2>今回のPCでWindows 11 Homeを選ぶ理由</h2>
+
+<p>
+
+今回のPCの用途は、
+
+</p>
+
+<ul>
+
+<li>3DCG</li>
+
+<li>Blender</li>
+
+<li>ゲーム制作</li>
+
+<li>動画編集</li>
+
+<li>AI</li>
+
+<li>ゲーム</li>
+
+<li>プログラミング</li>
+
+<li>一般的なPC作業</li>
+
+</ul>
+
+<p>
+
+です。
+
+</p>
+
+<div class="good">
+
+<strong>
+
+これらの用途なら、
+
+Windows 11 Homeで十分対応できます。
+
+</strong>
+
+</div>
+
+<p>
+
+将来、
+
+Windows Proが必要になるような用途が出てきた場合は、
+
+その時点でProを検討します。
+
+</p>
+
+</div>
+
+
+<!-- 色 -->
+
+<div class="card">
+
+<h2>Windowsの見た目もPCに合わせられる</h2>
+
+<p>
+
+今回のPCは、
+
+PC本体や周辺機器を
+
+<strong>白・黒</strong>
+
+で統一する予定です。
+
+</p>
+
+<p>
+
+Windowsでは、
+
+<strong>ダークモード</strong>
+
+や
+
+<strong>ライトモード</strong>
+
+など、
+
+画面の見た目も変更できます。
+
+</p>
+
+<div class="color-policy">
+
+<strong>
+
+PC本体：
+
+白・黒
+
+<br><br>
+
+Windows：
+
+好みに合わせてライト / ダークを選択
+
+</strong>
+
+</div>
+
+</div>
+
+
+<!-- OSの種類 -->
+
+<div class="card">
+
+<h2>OSにはWindows以外もある</h2>
+
+<table>
+
+<tr>
+<th>OS</th>
+<th>特徴</th>
+</tr>
+
+<tr>
+<td>Windows</td>
+<td>ゲーム・一般用途・ソフトの種類が非常に多い</td>
+</tr>
+
+<tr>
+<td>macOS</td>
+<td>Apple製Mac向け</td>
+</tr>
+
+<tr>
+<td>Linux</td>
+<td>無料で利用できるものが多く、開発やサーバー用途にも人気</td>
+</tr>
+
+<tr>
+<td>ChromeOS</td>
+<td>Chromebookなどで使われる</td>
+</tr>
+
+</table>
+
+<div class="good">
+
+今回のPCでは、
+
+<strong>ゲーム・3DCG・ゲーム制作・動画編集・AI</strong>
+
+などを幅広く行うため、
+
+<strong>Windows 11</strong>
+
+を使用します。
+
+</div>
+
+</div>
+
+
+<!-- Mac -->
+
+<div class="card">
+
+<h2>MacのmacOSとは何が違う？</h2>
+
+<p>
+
+Macには基本的に、
+
+<strong>macOS</strong>
+
+というOSが搭載されています。
+
+</p>
+
+<p>
+
+WindowsとmacOSは、
+
+どちらもPCを動かすためのOSですが、
+
+対応しているPCやソフトなどが異なります。
+
+</p>
+
+<div class="example">
+
+今回の自作PCは、
+
+<strong>Windows PC</strong>
+
+なので、
+
+macOSをインストールするのではなく、
+
+<strong>Windows 11</strong>
+
+を使用します。
+
+</div>
+
+</div>
+
+
+<!-- OSと性能 -->
+
+<div class="card">
+
+<h2>Windowsを高性能にするとPCも速くなる？</h2>
+
+<p>
+
+Windows 11 HomeとProの違いで、
+
+PCのゲーム性能が大幅に変わる、
+
+というわけではありません。
+
+</p>
+
+<p>
+
+PCの性能は、
+
+主に
+
+</p>
+
+<ul>
+
+<li>CPU</li>
+
+<li>GPU</li>
+
+<li>RAM</li>
+
+<li>SSD</li>
+
+</ul>
+
+<p>
+
+などのハードウェアによって決まります。
+
+</p>
+
+<div class="point">
+
+<strong>
+
+OSは「PCを速くする部品」というより、
+
+「PCの部品を使えるようにする基本ソフト」
+
+と考えましょう。
+
+</strong>
+
+</div>
+
+</div>
+
+
+<!-- 再インストール -->
+
+<div class="card">
+
+<h2>Windowsはあとから入れ直せる？</h2>
+
+<p>
+
+はい。
+
+Windowsは、
+
+SSDを交換したり、
+
+PCを初期化したりした場合に、
+
+再インストールできます。
+
+</p>
+
+<p>
+
+ただし、
+
+<strong>ライセンス認証</strong>
+
+については、
+
+使用しているライセンスの種類を確認する必要があります。
+
+</p>
+
+<div class="warning">
+
+<strong>
+
+「Windowsを再インストールする」
+
+ことと、
+
+「Windowsのライセンスを新しく購入する」
+
+ことは別の話です。
+
+</strong>
+
+</div>
+
+</div>
+
+
+<!-- バックアップ -->
+
+<div class="card">
+
+<h2>Windowsが入っているSSDが壊れたら？</h2>
+
+<p>
+
+Windowsが入ったSSDが壊れると、
+
+PCを正常に起動できなくなる場合があります。
+
+</p>
+
+<p>
+
+そのため、
+
+大切なデータは、
+
+<strong>別の場所にもバックアップ</strong>
+
+しておくことが重要です。
+
+</p>
+
+<div class="good">
+
+<strong>
+
+Windowsそのものよりも、
+
+写真・動画・制作データなど、
+
+「失ったら困るデータ」のバックアップを特に大切にします。
+
+</strong>
+
+</div>
+
+</div>
+
+
+<!-- 今回の採用 -->
+
+<div class="card">
+
+<h2>今回の採用OS</h2>
+
+<div class="windows">
+
+<h2 style="color:white;border:0;padding:0;">
+
+Windows 11 Home
+
+</h2>
+
+<p>
+
+今回の自作PCの基本OS
+
+</p>
+
+</div>
+
+<table>
+
+<tr>
+<th>項目</th>
+<th>今回の構成</th>
+</tr>
+
+<tr>
+<td>OS</td>
+<td>Windows 11 Home</td>
+</tr>
+
+<tr>
+<td>用途</td>
+<td>3DCG・ゲーム制作・動画編集・AI・ゲーム・プログラミング</td>
+</tr>
+
+<tr>
+<td>インストール先</td>
+<td>NVMe SSD 1TB</td>
+</tr>
+
+<tr>
+<td>ライセンス</td>
+<td>正規ライセンスを使用</td>
+</tr>
+
+<tr>
+<td>Windows Update</td>
+<td>適用する</td>
+</tr>
+
+<tr>
+<td>色</td>
+<td>Windowsのライト / ダークモードを好みに合わせて設定</td>
+</tr>
+
+</table>
+
+</div>
+
+
+<!-- 初心者の間違い -->
+
+<div class="card">
+
+<h2>初心者が勘違いしやすいこと</h2>
+
+<table>
+
+<tr>
+<th>勘違い</th>
+<th>正しくは</th>
+</tr>
+
+<tr>
+<td>Windows＝アプリ</td>
+<td>WindowsはPC全体を管理するOS</td>
+</tr>
+
+<tr>
+<td>WindowsがないとPCが完全に壊れる</td>
+<td>PC自体は部品として動作できても、一般的な操作環境として使いにくい</td>
+</tr>
+
+<tr>
+<td>Windows Homeは低性能</td>
+<td>Homeでもゲーム・3DCG・動画編集などができる</td>
+</tr>
+
+<tr>
+<td>Proにするとゲームが速くなる</td>
+<td>HomeとProは主に機能・管理面の違い</td>
+</tr>
+
+<tr>
+<td>Windowsを買えばPCが完成する</td>
+<td>CPU・GPU・RAM・SSDなどのハードウェアも必要</td>
+</tr>
+
+<tr>
+<td>Windowsは一度入れたら更新不要</td>
+<td>セキュリティや不具合修正のためアップデートする</td>
+</tr>
+
+</table>
+
+</div>
+
+
+<!-- まとめ -->
+
+<div class="card">
+
+<h2>初心者向けまとめ</h2>
+
+<p class="big">
+
+OSは、
+
+<strong>PCを動かすための「基本ソフト」</strong>
+
+です。
+
+</p>
+
+<ul>
+
+<li>
+<strong>WindowsはMicrosoftが作っているOS</strong>
+</li>
+
+<li>
+<strong>OSはPC全体を管理する</strong>
+</li>
+
+<li>
+<strong>アプリはWindowsの上で動く</strong>
+</li>
+
+<li>
+<strong>Windows 11にはHomeとProなどのエディションがある</strong>
+</li>
+
+<li>
+<strong>Homeでもゲーム・3DCG・動画編集・AIなどに使える</strong>
+</li>
+
+<li>
+<strong>Windowsを使用するには正規のライセンスが必要</strong>
+</li>
+
+<li>
+<strong>プロダクトキーは重要な情報</strong>
+</li>
+
+<li>
+<strong>Windows Updateで安全性や安定性を維持する</strong>
+</li>
+
+<li>
+<strong>WindowsはSSDにインストールする</strong>
+</li>
+
+<li>
+<strong>大切なデータは別の場所にもバックアップする</strong>
+</li>
+
+</ul>
+
+<div class="point">
+
+<strong>
+
+今回の採用：
+
+<br><br>
+
+Windows 11 Home
+
+<br><br>
+
+インストール先：NVMe SSD 1TB
+
+</strong>
+
+</div>
+
+</div>
+
+
+<!-- 最後 -->
+
+<div class="card">
+
+<h2>これだけ覚えておけばOK</h2>
+
+<p class="big">
+
+<strong>
+
+OSは「PCを動かすための基本ソフト」。
+
+</strong>
+
+</p>
+
+<p>
+
+CPUやGPUなどの部品が「体」なら、
+
+Windowsは、
+
+その体を人間が操作できるようにしてくれる
+
+<strong>「司令塔」</strong>
+
+のようなものです。
+
+</p>
+
+<div class="good">
+
+<strong>
+
+今回の自作PCでは、
+
+Windows 11 Homeを使用して、
+
+3DCG・ゲーム制作・動画編集・AI・ゲーム・プログラミングなど、
+
+幅広い用途に使えるPCにします。
+
+</strong>
+
+</div>
+
+</div>
+
+
+</div>
+
+
+<footer>
+
+自作PC構成解説｜OS・Windows編
+
+</footer>
+
+
+</body>
+</html>

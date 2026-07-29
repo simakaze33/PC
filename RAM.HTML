@@ -1,0 +1,2132 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>RAM（メモリ）とは？</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family:"Yu Gothic","Meiryo",sans-serif;
+    background:#f3f5f7;
+    color:#222;
+    line-height:1.9;
+}
+
+header{
+    background:linear-gradient(90deg,#1565c0,#42a5f5);
+    color:white;
+    text-align:center;
+    padding:45px 20px;
+}
+
+header h1{
+    margin:0;
+    font-size:40px;
+}
+
+header p{
+    font-size:18px;
+}
+
+.container{
+    width:92%;
+    max-width:1200px;
+    margin:auto;
+    padding:30px 0;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    padding:28px;
+    margin-bottom:28px;
+    box-shadow:0 4px 12px rgba(0,0,0,.12);
+}
+
+.card h2{
+    color:#1565c0;
+    border-left:8px solid #1565c0;
+    padding-left:15px;
+}
+
+.card h3{
+    color:#1976d2;
+    margin-top:28px;
+}
+
+.big{
+    font-size:22px;
+    font-weight:bold;
+}
+
+.point{
+    background:#e3f2fd;
+    border-left:6px solid #2196f3;
+    padding:18px;
+    margin:20px 0;
+    border-radius:8px;
+}
+
+.note{
+    background:#fff8dc;
+    border-left:6px solid #ff9800;
+    padding:18px;
+    margin:20px 0;
+    border-radius:8px;
+}
+
+.warning{
+    background:#ffebee;
+    border-left:6px solid #f44336;
+    padding:18px;
+    margin:20px 0;
+    border-radius:8px;
+}
+
+.good{
+    background:#e8f5e9;
+    border-left:6px solid #4caf50;
+    padding:18px;
+    margin:20px 0;
+    border-radius:8px;
+}
+
+.example{
+    background:#f5f5f5;
+    border:1px solid #ddd;
+    padding:18px;
+    margin:20px 0;
+    border-radius:8px;
+}
+
+.memory-box{
+    background:#f5f9ff;
+    border:2px solid #2196f3;
+    border-radius:15px;
+    padding:25px;
+    text-align:center;
+    margin:25px 0;
+}
+
+.memory-stick{
+    display:inline-block;
+    background:white;
+    border:2px solid #1565c0;
+    border-radius:8px;
+    padding:20px;
+    margin:8px;
+    min-width:150px;
+    font-weight:bold;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin:20px 0;
+}
+
+th{
+    background:#1565c0;
+    color:white;
+    padding:13px;
+}
+
+td{
+    border:1px solid #ddd;
+    padding:13px;
+    vertical-align:top;
+}
+
+ul{
+    padding-left:25px;
+}
+
+.big-list li{
+    margin:10px 0;
+}
+
+.term{
+    color:#1565c0;
+    font-weight:bold;
+}
+
+footer{
+    text-align:center;
+    background:#1565c0;
+    color:white;
+    padding:25px;
+    margin-top:40px;
+}
+
+@media(max-width:700px){
+
+    header h1{
+        font-size:30px;
+    }
+
+    .card{
+        padding:20px;
+    }
+
+    table{
+        font-size:14px;
+    }
+
+    .memory-stick{
+        min-width:100px;
+    }
+
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<header>
+
+<h1>RAM（メモリ）って何？</h1>
+
+<p>
+PC初心者でも分かる「RAM・メモリ超やさしい解説」
+</p>
+
+</header>
+
+
+<div class="container">
+
+
+<!-- イントロ -->
+
+<div class="card">
+
+<h2>まず、RAMを一言でいうと？</h2>
+
+<p class="big">
+
+RAMは、
+
+「PCが今使っているデータを一時的に置いておく場所」
+
+です。
+
+</p>
+
+<p>
+
+RAMは、
+
+<strong>Random Access Memory</strong>
+
+の略です。
+
+一般的には、
+
+<strong>メモリ</strong>
+
+と呼ばれています。
+
+</p>
+
+<div class="point">
+
+<strong>
+
+RAM = PCの「作業机」
+
+</strong>
+
+</div>
+
+<p>
+
+机が広ければ、
+
+たくさんの本や道具を広げて、
+
+同時に作業できます。
+
+</p>
+
+<p>
+
+PCのRAMも同じです。
+
+<strong>RAMの容量が大きいほど、
+
+たくさんのアプリやデータを同時に扱いやすくなります。</strong>
+
+</p>
+
+</div>
+
+
+<!-- 人間 -->
+
+<div class="card">
+
+<h2>人間の作業に例えると？</h2>
+
+<p>
+
+PCを人間の仕事場に例えてみましょう。
+
+</p>
+
+<table>
+
+<tr>
+<th>PC</th>
+<th>人間に例えると</th>
+</tr>
+
+<tr>
+<td>CPU</td>
+<td>頭脳・作業する人</td>
+</tr>
+
+<tr>
+<td>RAM</td>
+<td>机</td>
+</tr>
+
+<tr>
+<td>SSD</td>
+<td>本棚・倉庫</td>
+</tr>
+
+<tr>
+<td>GPU</td>
+<td>映像や大量計算の専門家</td>
+</tr>
+
+</table>
+
+<div class="example">
+
+例えば、
+
+机がとても小さいとします。
+
+<br><br>
+
+本を1冊広げる
+
+→
+
+次の本を置く場所がない
+
+→
+
+一度本を片付ける
+
+→
+
+別の本を出す
+
+<br><br>
+
+となってしまいます。
+
+</div>
+
+<p>
+
+RAMが少ないPCでも、
+
+これと似たことが起こります。
+
+</p>
+
+</div>
+
+
+<!-- RAMとSSD -->
+
+<div class="card">
+
+<h2>RAMとSSDは何が違う？</h2>
+
+<p>
+
+初心者が特に混乱しやすいのが、
+
+<strong>RAMとSSDの違い</strong>
+
+です。
+
+</p>
+
+<table>
+
+<tr>
+<th>RAM</th>
+<th>SSD</th>
+</tr>
+
+<tr>
+<td>作業机</td>
+<td>本棚・倉庫</td>
+</tr>
+
+<tr>
+<td>今使うデータを置く</td>
+<td>長期間保存するデータを置く</td>
+</tr>
+
+<tr>
+<td>電源を切ると基本的に内容が消える</td>
+<td>電源を切ってもデータが残る</td>
+</tr>
+
+<tr>
+<td>非常に高速</td>
+<td>RAMより遅い</td>
+</tr>
+
+<tr>
+<td>容量は比較的小さい</td>
+<td>大容量にしやすい</td>
+</tr>
+
+</table>
+
+<div class="point">
+
+<strong>
+
+RAM = 今使う場所
+
+<br>
+
+SSD = 保存しておく場所
+
+</strong>
+
+</div>
+
+</div>
+
+
+<!-- 電源 -->
+
+<div class="card">
+
+<h2>RAMのデータはなぜ消えるの？</h2>
+
+<p>
+
+RAMは、
+
+<strong>一時的な記憶装置</strong>
+
+です。
+
+</p>
+
+<p>
+
+PCの電源を切ると、
+
+RAMに置いていたデータは基本的に失われます。
+
+</p>
+
+<div class="example">
+
+例えば、
+
+Wordで文章を作っているとします。
+
+<br><br>
+
+作業中のデータ
+
+↓
+
+RAM
+
+<br><br>
+
+「保存」を押す
+
+↓
+
+SSD
+
+<br><br>
+
+というイメージです。
+
+</div>
+
+<div class="warning">
+
+<strong>
+
+作業中のデータを保存せずにPCの電源を切ると、
+
+失われる可能性があります。
+
+</strong>
+
+</div>
+
+</div>
+
+
+<!-- 容量 -->
+
+<div class="card">
+
+<h2>RAMの「容量」って何？</h2>
+
+<p>
+
+RAMには、
+
+<strong>GB（ギガバイト）</strong>
+
+という単位があります。
+
+</p>
+
+<p>
+
+これは、
+
+<strong>どれくらいの量のデータをRAMに置けるか</strong>
+
+を表します。
+
+</p>
+
+<table>
+
+<tr>
+<th>容量</th>
+<th>イメージ</th>
+</tr>
+
+<tr>
+<td>8GB</td>
+<td>小さめの机</td>
+</tr>
+
+<tr>
+<td>16GB</td>
+<td>普通～広めの机</td>
+</tr>
+
+<tr>
+<td>32GB</td>
+<td>かなり広い机</td>
+</tr>
+
+<tr>
+<td>64GB</td>
+<td>非常に広い机</td>
+</tr>
+
+<tr>
+<td>128GB</td>
+<td>巨大な作業スペース</td>
+</tr>
+
+</table>
+
+<div class="note">
+
+<strong>
+
+容量が多いほど必ずPCが速くなる、
+
+という意味ではありません。
+
+</strong>
+
+<br><br>
+
+必要な容量を超えて余っている場合、
+
+さらに増設しても大きな速度向上は得られないことがあります。
+
+</div>
+
+</div>
+
+
+<!-- 8GB -->
+
+<div class="card">
+
+<h2>8GBだとどうなる？</h2>
+
+<p>
+
+8GBでも、
+
+インターネット閲覧や軽い作業などはできます。
+
+</p>
+
+<p>
+
+しかし、
+
+</p>
+
+<ul>
+
+<li>ブラウザのタブを大量に開く</li>
+
+<li>動画編集</li>
+
+<li>3DCG</li>
+
+<li>ゲーム</li>
+
+<li>大きな画像の編集</li>
+
+<li>複数のアプリを同時に起動</li>
+
+</ul>
+
+<p>
+
+などをすると、
+
+容量が足りなくなる可能性があります。
+
+</p>
+
+</div>
+
+
+<!-- 16GB -->
+
+<div class="card">
+
+<h2>16GBだとどうなる？</h2>
+
+<p>
+
+16GBになると、
+
+一般的なPC作業がかなりやりやすくなります。
+
+</p>
+
+<ul>
+
+<li>Webブラウザ</li>
+
+<li>Office</li>
+
+<li>プログラミング</li>
+
+<li>軽めのゲーム</li>
+
+<li>一般的な画像編集</li>
+
+</ul>
+
+<p>
+
+などに向いています。
+
+</p>
+
+</div>
+
+
+<!-- 32GB -->
+
+<div class="card">
+
+<h2>32GBだとどうなる？</h2>
+
+<p>
+
+32GBになると、
+
+<strong>制作・ゲーム・複数アプリの同時使用</strong>
+
+などに余裕が出てきます。
+
+</p>
+
+<p>
+
+今回のPCでは、
+
+<strong>32GB</strong>
+
+を採用予定です。
+
+</p>
+
+<div class="good">
+
+<strong>今回の用途</strong>
+
+<br><br>
+
+3DCG
+
+<br>
+
+ゲーム制作
+
+<br>
+
+動画編集
+
+<br>
+
+AI
+
+<br>
+
+プログラミング
+
+<br>
+
+複数アプリの同時使用
+
+<br><br>
+
+↓
+
+<br><br>
+
+<strong>32GBを採用</strong>
+
+</div>
+
+</div>
+
+
+<!-- 64GB -->
+
+<div class="card">
+
+<h2>64GB以上は必要？</h2>
+
+<p>
+
+人によっては必要になります。
+
+</p>
+
+<p>
+
+例えば、
+
+</p>
+
+<ul>
+
+<li>非常に大きな3DCGデータ</li>
+
+<li>高解像度動画編集</li>
+
+<li>大量の画像処理</li>
+
+<li>大規模な仮想マシン</li>
+
+<li>大量のデータを扱うプログラム</li>
+
+<li>複数の重いアプリを同時使用</li>
+
+</ul>
+
+<p>
+
+などでは、
+
+64GB以上が役立つ場合があります。
+
+</p>
+
+<div class="note">
+
+RAMは、
+
+「必要な量を確保する」
+
+ことが重要です。
+
+</div>
+
+</div>
+
+
+<!-- メモリ速度 -->
+
+<div class="card">
+
+<h2>「DDR5-6000」って何？</h2>
+
+<p>
+
+今回のメモリには、
+
+</p>
+
+<div class="memory-box">
+
+<strong style="font-size:28px;">
+
+DDR5-6000
+
+</strong>
+
+</div>
+
+<p>
+
+という表記があります。
+
+</p>
+
+<table>
+
+<tr>
+<th>部分</th>
+<th>意味</th>
+</tr>
+
+<tr>
+<td>DDR</td>
+<td>メモリの規格・方式</td>
+</tr>
+
+<tr>
+<td>5</td>
+<td>DDRの世代</td>
+</tr>
+
+<tr>
+<td>6000</td>
+<td>メモリのデータ転送速度を表す代表的な数字</td>
+</tr>
+
+</table>
+
+<p>
+
+現在の自作PCでは、
+
+<strong>DDR5</strong>
+
+が使われることが多くなっています。
+
+</p>
+
+</div>
+
+
+<!-- DDRとは -->
+
+<div class="card">
+
+<h2>DDRって何？</h2>
+
+<p>
+
+DDRは、
+
+<strong>Double Data Rate</strong>
+
+の略です。
+
+</p>
+
+<p>
+
+メモリがデータを効率よく転送するための方式です。
+
+</p>
+
+<p>
+
+DDRには世代があります。
+
+</p>
+
+<table>
+
+<tr>
+<th>規格</th>
+<th>特徴</th>
+</tr>
+
+<tr>
+<td>DDR3</td>
+<td>古い世代</td>
+</tr>
+
+<tr>
+<td>DDR4</td>
+<td>現在も多く使われる世代</td>
+</tr>
+
+<tr>
+<td>DDR5</td>
+<td>新しい世代</td>
+</tr>
+
+</table>
+
+<div class="warning">
+
+<strong>
+
+DDR4のメモリを、
+
+DDR5対応マザーボードにそのまま取り付けることはできません。
+
+</strong>
+
+</div>
+
+<p>
+
+メモリ規格は、
+
+<strong>マザーボードとCPUの対応を確認して選ぶ</strong>
+
+必要があります。
+
+</p>
+
+</div>
+
+
+<!-- メモリスティック -->
+
+<div class="card">
+
+<h2>RAMの「棒」は何？</h2>
+
+<p>
+
+PCショップで売られているRAMを見ると、
+
+細長い板のような形をしています。
+
+</p>
+
+<div class="memory-box">
+
+<div class="memory-stick">
+
+RAM<br>
+16GB
+</div>
+
+<div class="memory-stick">
+
+RAM<br>
+16GB
+</div>
+
+</div>
+
+<p>
+
+この1本を、
+
+<strong>メモリモジュール</strong>
+
+などと呼びます。
+
+</p>
+
+<p>
+
+一般的なデスクトップPCでは、
+
+このメモリをマザーボードの
+
+<strong>メモリスロット</strong>
+
+に取り付けます。
+
+</p>
+
+</div>
+
+
+<!-- 16GBx2 -->
+
+<div class="card">
+
+<h2>「16GB × 2」って何？</h2>
+
+<p>
+
+今回の構成では、
+
+</p>
+
+<div class="memory-box">
+
+<strong style="font-size:28px;">
+
+16GB × 2 = 32GB
+
+</strong>
+
+</div>
+
+<p>
+
+という構成を予定しています。
+
+</p>
+
+<p>
+
+つまり、
+
+<strong>16GBのメモリを2枚使う</strong>
+
+ということです。
+
+</p>
+
+</div>
+
+
+<!-- デュアルチャネル -->
+
+<div class="card">
+
+<h2>なぜ32GBを1枚ではなく16GBを2枚にするの？</h2>
+
+<p>
+
+対応するマザーボードでは、
+
+複数のメモリを適切に組み合わせることで、
+
+<strong>メモリのデータ転送を効率化</strong>
+
+できます。
+
+</p>
+
+<p>
+
+代表的なのが、
+
+<strong>デュアルチャネル</strong>
+
+です。
+
+</p>
+
+<div class="example">
+
+1車線の道路
+
+↓
+
+車が1列で走る
+
+<br><br>
+
+2車線の道路
+
+↓
+
+車が2列で走れる
+
+</div>
+
+<p>
+
+これと似たイメージで、
+
+メモリへのデータ転送経路を増やして、
+
+効率を高めます。
+
+</p>
+
+<div class="good">
+
+<strong>
+
+そのため、
+
+16GB × 2 = 32GB
+
+という構成は、
+
+自作PCではよく使われます。
+
+</strong>
+
+</div>
+
+<div class="note">
+
+ただし、
+
+単純に「2枚なら必ず2倍速い」
+
+という意味ではありません。
+
+また、
+
+マザーボードの指定スロットに正しく取り付けることが重要です。
+
+</div>
+
+</div>
+
+
+<!-- メモリスロット -->
+
+<div class="card">
+
+<h2>メモリスロットって何？</h2>
+
+<p>
+
+メモリスロットは、
+
+<strong>RAMを差し込む場所</strong>
+
+です。
+
+</p>
+
+<p>
+
+マザーボードには、
+
+複数のメモリスロットがあります。
+
+</p>
+
+<div class="example">
+
+マザーボード
+
+<br><br>
+
+[ RAM ]
+
+[ RAM ]
+
+[ RAM ]
+
+[ RAM ]
+
+<br><br>
+
+このようなスロットにメモリを取り付けます。
+
+</div>
+
+<div class="warning">
+
+<strong>
+
+メモリは、
+
+どこに差しても同じとは限りません。
+
+</strong>
+
+<br><br>
+
+2枚構成の場合は、
+
+マザーボードの説明書で指定されたスロットを使用します。
+
+</div>
+
+</div>
+
+
+<!-- メモリ不足 -->
+
+<div class="card">
+
+<h2>RAMが足りなくなるとどうなる？</h2>
+
+<p>
+
+例えば、
+
+PCのRAMが32GBあるとします。
+
+</p>
+
+<p>
+
+現在使用しているアプリなどが、
+
+合計で30GB程度のRAMを使っているとします。
+
+</p>
+
+<p>
+
+残りが少なくなるため、
+
+新しいアプリを開いたときに、
+
+PCが別の方法でデータをやりくりする必要があります。
+
+</p>
+
+<p>
+
+その結果、
+
+<strong>動作が遅く感じる</strong>
+
+ことがあります。
+
+</p>
+
+</div>
+
+
+<!-- 仮想メモリ -->
+
+<div class="card">
+
+<h2>RAMが足りないときの「仮想メモリ」</h2>
+
+<p>
+
+Windowsには、
+
+<strong>仮想メモリ</strong>
+
+という仕組みがあります。
+
+</p>
+
+<p>
+
+RAMが足りなくなった場合に、
+
+SSDなどのストレージの一部を、
+
+RAMのように利用する仕組みです。
+
+</p>
+
+<div class="point">
+
+<strong>
+
+RAM
+
+↓
+
+足りない
+
+↓
+
+SSDの一部を一時的に利用
+
+</strong>
+
+</div>
+
+<p>
+
+ただし、
+
+SSDはRAMほど高速ではありません。
+
+</p>
+
+<div class="warning">
+
+<strong>
+
+仮想メモリは、
+
+「RAMを完全に置き換えるもの」ではありません。
+
+</strong>
+
+</div>
+
+</div>
+
+
+<!-- 使用率 -->
+
+<div class="card">
+
+<h2>メモリ使用率って何？</h2>
+
+<p>
+
+Windowsのタスクマネージャーなどを見ると、
+
+<strong>メモリ使用率</strong>
+
+を確認できます。
+
+</p>
+
+<p>
+
+例えば、
+
+32GBのRAMを搭載したPCで、
+
+16GB使用していれば、
+
+</p>
+
+<div class="memory-box">
+
+<strong style="font-size:28px;">
+
+約50%
+
+</strong>
+
+</div>
+
+<p>
+
+というイメージです。
+
+</p>
+
+<table>
+
+<tr>
+<th>使用量</th>
+<th>32GBの場合のイメージ</th>
+</tr>
+
+<tr>
+<td>8GB</td>
+<td>約25%</td>
+</tr>
+
+<tr>
+<td>16GB</td>
+<td>約50%</td>
+</tr>
+
+<tr>
+<td>24GB</td>
+<td>約75%</td>
+</tr>
+
+<tr>
+<td>30GB</td>
+<td>約94%</td>
+</tr>
+
+<tr>
+<td>32GB</td>
+<td>ほぼ100%</td>
+</tr>
+
+</table>
+
+</div>
+
+
+<!-- EXPO -->
+
+<div class="card">
+
+<h2>メモリの速度を設定する「EXPO」</h2>
+
+<p>
+
+DDR5メモリを購入すると、
+
+「DDR5-6000」と書いてあるのに、
+
+PCを組み立てた直後は、
+
+設定によってはその速度で動作しない場合があります。
+
+</p>
+
+<p>
+
+そこで、
+
+AMD Ryzen向けのメモリ設定機能として、
+
+<strong>AMD EXPO</strong>
+
+があります。
+
+</p>
+
+<p>
+
+EXPO対応メモリでは、
+
+BIOS/UEFIから対応するプロファイルを選択することで、
+
+メモリの性能設定を簡単に行える場合があります。
+
+</p>
+
+<div class="note">
+
+<strong>
+
+EXPOは、
+
+「メモリを物理的に速いメモリへ交換する」
+
+ものではありません。
+
+<br><br>
+
+メモリに用意された設定値を、
+
+BIOS/UEFIから適用するための仕組みです。
+
+</strong>
+
+</div>
+
+</div>
+
+
+<!-- RAMとCPU -->
+
+<div class="card">
+
+<h2>RAMとCPUはどう関係している？</h2>
+
+<p>
+
+CPUは、
+
+RAMに置かれたデータを読み書きしながら、
+
+さまざまな計算を行います。
+
+</p>
+
+<div class="example">
+
+SSD
+
+↓
+
+データを保存
+
+<br><br>
+
+RAM
+
+↓
+
+現在使っているデータを置く
+
+<br><br>
+
+CPU
+
+↓
+
+データを計算する
+
+</div>
+
+<p>
+
+そのため、
+
+CPUだけ高性能でも、
+
+RAMが不足すると、
+
+PC全体の使い勝手が悪くなる場合があります。
+
+</p>
+
+</div>
+
+
+<!-- RAMとGPU -->
+
+<div class="card">
+
+<h2>RAMとGPUのメモリは違う？</h2>
+
+<p>
+
+はい。
+
+ここも初心者が混乱しやすいポイントです。
+
+</p>
+
+<p>
+
+通常のPCのRAMとは別に、
+
+GPUには<strong>VRAM</strong>があります。
+
+</p>
+
+<table>
+
+<tr>
+<th>種類</th>
+<th>主に使う部品</th>
+<th>主な用途</th>
+</tr>
+
+<tr>
+<td>RAM</td>
+<td>CPU・PC全体</td>
+<td>Windows・アプリ・ゲームなど</td>
+</tr>
+
+<tr>
+<td>VRAM</td>
+<td>GPU</td>
+<td>3Dデータ・テクスチャ・映像など</td>
+</tr>
+
+</table>
+
+<div class="point">
+
+<strong>
+
+RAM = PC全体の作業スペース
+
+<br>
+
+VRAM = GPU専用の作業スペース
+
+</strong>
+
+</div>
+
+</div>
+
+
+<!-- 3DCG -->
+
+<div class="card">
+
+<h2>3DCGではRAMが何に使われる？</h2>
+
+<p>
+
+Blenderなどの3DCGソフトでは、
+
+RAMがさまざまなデータを扱うために使われます。
+
+</p>
+
+<ul>
+
+<li>3Dモデル</li>
+
+<li>シーンデータ</li>
+
+<li>テクスチャ</li>
+
+<li>アニメーション</li>
+
+<li>物理演算用データ</li>
+
+<li>他のアプリケーション</li>
+
+</ul>
+
+<p>
+
+非常に大きな3Dシーンを作る場合、
+
+RAM容量が重要になることがあります。
+
+</p>
+
+</div>
+
+
+<!-- 動画編集 -->
+
+<div class="card">
+
+<h2>動画編集ではRAMが何に使われる？</h2>
+
+<p>
+
+動画編集ソフトでも、
+
+作業中の映像やデータを扱うためにRAMが使われます。
+
+</p>
+
+<p>
+
+特に、
+
+</p>
+
+<ul>
+
+<li>高解像度動画</li>
+
+<li>複数の映像レイヤー</li>
+
+<li>エフェクト</li>
+
+<li>複数アプリの同時使用</li>
+
+</ul>
+
+<p>
+
+などでは、
+
+RAM容量が重要になる場合があります。
+
+</p>
+
+</div>
+
+
+<!-- AI -->
+
+<div class="card">
+
+<h2>AIではRAMが何に使われる？</h2>
+
+<p>
+
+AI処理では、
+
+モデルやデータをメモリへ読み込むことがあります。
+
+</p>
+
+<p>
+
+ただし、
+
+AIでは<strong>GPUのVRAM容量</strong>
+
+も非常に重要です。
+
+</p>
+
+<div class="note">
+
+AI用途では、
+
+「RAMだけ増やせば何でも解決」
+
+というわけではありません。
+
+<br><br>
+
+RAMとGPUのVRAMは別物です。
+
+</div>
+
+</div>
+
+
+<!-- 今回 -->
+
+<div class="card">
+
+<h2>今回のPCで採用するRAM</h2>
+
+<div class="memory-box">
+
+<strong style="font-size:28px;">
+
+DDR5-6000
+
+<br>
+
+32GB
+
+<br>
+
+16GB × 2
+
+</strong>
+
+</div>
+
+<table>
+
+<tr>
+<th>項目</th>
+<th>今回の構成</th>
+</tr>
+
+<tr>
+<td>規格</td>
+<td>DDR5</td>
+</tr>
+
+<tr>
+<td>容量</td>
+<td>32GB</td>
+</tr>
+
+<tr>
+<td>構成</td>
+<td>16GB × 2</td>
+</tr>
+
+<tr>
+<td>速度</td>
+<td>DDR5-6000</td>
+</tr>
+
+<tr>
+<td>CPU</td>
+<td>Ryzen 7 7700X</td>
+</tr>
+
+<tr>
+<td>マザーボード</td>
+<td>ASUS ROG STRIX B650E-F GAMING WIFI</td>
+</tr>
+
+</table>
+
+</div>
+
+
+<!-- なぜ32 -->
+
+<div class="card">
+
+<h2>なぜ32GBを選ぶの？</h2>
+
+<p>
+
+今回のPCは、
+
+普通のネット閲覧だけをするPCではありません。
+
+</p>
+
+<p>
+
+主な用途は、
+
+</p>
+
+<ul class="big-list">
+
+<li>3DCG</li>
+
+<li>Blender</li>
+
+<li>ゲーム制作</li>
+
+<li>動画編集</li>
+
+<li>AI</li>
+
+<li>プログラミング</li>
+
+<li>ゲーム</li>
+
+<li>複数アプリの同時使用</li>
+
+</ul>
+
+<p>
+
+です。
+
+</p>
+
+<p>
+
+そのため、
+
+<strong>16GBよりも余裕のある32GB</strong>
+
+を採用しています。
+
+</p>
+
+<div class="good">
+
+<strong>
+
+32GBなら、
+
+普段の作業だけでなく、
+
+3DCG・ゲーム制作・動画編集などでも
+
+余裕を確保しやすい構成です。
+
+</strong>
+
+</div>
+
+</div>
+
+
+<!-- 増設 -->
+
+<div class="card">
+
+<h2>RAMは後から増やせる？</h2>
+
+<p>
+
+基本的には可能です。
+
+</p>
+
+<p>
+
+マザーボードに空いているメモリスロットがあれば、
+
+追加のメモリを取り付けられます。
+
+</p>
+
+<div class="example">
+
+現在
+
+<br>
+
+16GB + 16GB
+
+↓
+
+<strong>32GB</strong>
+
+<br><br>
+
+将来、
+
+<br>
+
+32GB + 32GB
+
+↓
+
+<strong>64GB</strong>
+
+<br><br>
+
+などへ増設できる場合があります。
+
+</div>
+
+<div class="warning">
+
+ただし、
+
+異なるメーカー・容量・速度のメモリを混ぜる場合は、
+
+互換性や安定性に注意が必要です。
+
+</div>
+
+</div>
+
+
+<!-- 速度だけではない -->
+
+<div class="card">
+
+<h2>RAMは「容量」だけ見ればいい？</h2>
+
+<p>
+
+いいえ。
+
+RAMには、
+
+<strong>容量以外にもいくつか重要な要素</strong>
+
+があります。
+
+</p>
+
+<table>
+
+<tr>
+<th>項目</th>
+<th>簡単な意味</th>
+</tr>
+
+<tr>
+<td>容量</td>
+<td>どれくらいのデータを置けるか</td>
+</tr>
+
+<tr>
+<td>速度</td>
+<td>データをどれくらい速く転送できるか</td>
+</tr>
+
+<tr>
+<td>レイテンシ</td>
+<td>データを要求してから応答するまでの遅延</td>
+</tr>
+
+<tr>
+<td>規格</td>
+<td>DDR4・DDR5など</td>
+</tr>
+
+<tr>
+<td>枚数・構成</td>
+<td>1枚・2枚など</td>
+</tr>
+
+</table>
+
+</div>
+
+
+<!-- 選び方 -->
+
+<div class="card">
+
+<h2>RAMを選ぶときのポイント</h2>
+
+<ol class="big-list">
+
+<li>
+
+<strong>容量</strong>
+
+<br>
+
+自分の用途に必要な容量を選びます。
+
+</li>
+
+<li>
+
+<strong>規格</strong>
+
+<br>
+
+マザーボードがDDR4なのかDDR5なのか確認します。
+
+</li>
+
+<li>
+
+<strong>速度</strong>
+
+<br>
+
+CPUやマザーボードに合った速度を選びます。
+
+</li>
+
+<li>
+
+<strong>枚数</strong>
+
+<br>
+
+2枚組など、適切な構成を選びます。
+
+</li>
+
+<li>
+
+<strong>互換性</strong>
+
+<br>
+
+マザーボード・CPUとの組み合わせを確認します。
+
+</li>
+
+<li>
+
+<strong>増設の余地</strong>
+
+<br>
+
+将来RAMを増やす予定があるなら、空きスロットも確認します。
+
+</li>
+
+</ol>
+
+</div>
+
+
+<!-- 初心者まとめ -->
+
+<div class="card">
+
+<h2>初心者向けまとめ</h2>
+
+<p class="big">
+
+RAMは、
+
+<strong>PCが今使っているデータを一時的に置いておく「作業机」</strong>
+
+です。
+
+</p>
+
+<p>
+
+容量が大きいほど、
+
+複数のアプリや大きなデータを同時に扱いやすくなります。
+
+</p>
+
+<p>
+
+RAMは、
+
+SSDとは違って、
+
+<strong>PCの電源を切ると基本的にデータが消えます。</strong>
+
+</p>
+
+<p>
+
+また、
+
+<strong>DDR5-6000</strong>
+
+のように、
+
+規格や速度も重要です。
+
+</p>
+
+<p>
+
+<strong>16GB × 2 = 32GB</strong>
+
+のように、
+
+複数枚で使用することもあります。
+
+</p>
+
+<div class="point">
+
+<strong>
+
+RAM = PCの作業机
+
+<br><br>
+
+机が広いほど、
+
+たくさんの作業を同時にしやすい！
+
+</strong>
+
+</div>
+
+</div>
+
+
+<!-- 覚える -->
+
+<div class="card">
+
+<h2>これだけは覚えておこう</h2>
+
+<ol class="big-list">
+
+<li>
+<strong>RAMはPCの「作業机」</strong>
+</li>
+
+<li>
+<strong>RAMの容量はGBで表す</strong>
+</li>
+
+<li>
+<strong>容量が多いほど、複数の作業を同時にしやすい</strong>
+</li>
+
+<li>
+<strong>RAMは電源を切ると基本的にデータが消える</strong>
+</li>
+
+<li>
+<strong>SSDは保存場所、RAMは作業場所</strong>
+</li>
+
+<li>
+<strong>DDR4とDDR5には互換性がない</strong>
+</li>
+
+<li>
+<strong>16GB × 2 = 32GB</strong>
+</li>
+
+<li>
+<strong>2枚構成ではデュアルチャネルを利用できる場合がある</strong>
+</li>
+
+<li>
+<strong>RAMとGPUのVRAMは別物</strong>
+</li>
+
+<li>
+<strong>今回のPCではDDR5-6000 32GB（16GB×2）を採用</strong>
+</li>
+
+</ol>
+
+</div>
+
+
+</div>
+
+
+<footer>
+
+自作PC構成解説｜RAM（メモリ）編
+
+</footer>
+
+
+</body>
+</html>

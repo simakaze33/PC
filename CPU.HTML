@@ -1,0 +1,1628 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>CPUとは？</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family:"Yu Gothic","Meiryo",sans-serif;
+    background:#f3f5f7;
+    color:#222;
+    line-height:1.9;
+}
+
+header{
+    background:linear-gradient(90deg,#1565c0,#42a5f5);
+    color:white;
+    text-align:center;
+    padding:45px 20px;
+}
+
+header h1{
+    margin:0;
+    font-size:40px;
+}
+
+header p{
+    font-size:18px;
+}
+
+.container{
+    width:92%;
+    max-width:1200px;
+    margin:auto;
+    padding:30px 0;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    padding:28px;
+    margin-bottom:28px;
+    box-shadow:0 4px 12px rgba(0,0,0,.12);
+}
+
+.card h2{
+    color:#1565c0;
+    border-left:8px solid #1565c0;
+    padding-left:15px;
+}
+
+.card h3{
+    color:#1976d2;
+    margin-top:28px;
+}
+
+.big{
+    font-size:22px;
+    font-weight:bold;
+}
+
+.point{
+    background:#e3f2fd;
+    border-left:6px solid #2196f3;
+    padding:18px;
+    margin:20px 0;
+    border-radius:8px;
+}
+
+.note{
+    background:#fff8dc;
+    border-left:6px solid #ff9800;
+    padding:18px;
+    margin:20px 0;
+    border-radius:8px;
+}
+
+.warning{
+    background:#ffebee;
+    border-left:6px solid #f44336;
+    padding:18px;
+    margin:20px 0;
+    border-radius:8px;
+}
+
+.good{
+    background:#e8f5e9;
+    border-left:6px solid #4caf50;
+    padding:18px;
+    margin:20px 0;
+    border-radius:8px;
+}
+
+.example{
+    background:#f5f5f5;
+    border:1px solid #ddd;
+    padding:18px;
+    margin:20px 0;
+    border-radius:8px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin:20px 0;
+}
+
+th{
+    background:#1565c0;
+    color:white;
+    padding:13px;
+}
+
+td{
+    border:1px solid #ddd;
+    padding:13px;
+    vertical-align:top;
+}
+
+.term{
+    font-weight:bold;
+    color:#1565c0;
+}
+
+ul{
+    padding-left:25px;
+}
+
+.big-list li{
+    margin:10px 0;
+}
+
+.cpu-box{
+    background:linear-gradient(135deg,#e3f2fd,#f5f9ff);
+    border:2px solid #2196f3;
+    border-radius:15px;
+    padding:25px;
+    margin:25px 0;
+    text-align:center;
+}
+
+.cpu-core{
+    display:inline-block;
+    background:white;
+    border:2px solid #1565c0;
+    border-radius:10px;
+    padding:15px;
+    margin:6px;
+    min-width:100px;
+    font-weight:bold;
+}
+
+footer{
+    text-align:center;
+    background:#1565c0;
+    color:white;
+    padding:25px;
+    margin-top:40px;
+}
+
+@media(max-width:700px){
+
+    header h1{
+        font-size:30px;
+    }
+
+    .card{
+        padding:20px;
+    }
+
+    table{
+        font-size:14px;
+    }
+
+    .cpu-core{
+        min-width:70px;
+    }
+
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<header>
+
+<h1>CPUって何？</h1>
+
+<p>
+PC初心者でも分かる「CPU超やさしい解説」
+</p>
+
+</header>
+
+
+<div class="container">
+
+
+<!-- イントロ -->
+
+<div class="card">
+
+<h2>まず、CPUを一言でいうと？</h2>
+
+<p class="big">
+
+CPUは、
+
+「PCの計算や処理をする中心的な部品」
+
+です。
+
+</p>
+
+<p>
+
+CPUは、
+
+<strong>Central Processing Unit</strong>
+
+の略です。
+
+日本語では、
+
+<strong>中央処理装置</strong>
+
+と呼ばれます。
+
+</p>
+
+<div class="point">
+
+ものすごく簡単に言うと、
+
+<br><br>
+
+<strong>CPU = PCの頭脳</strong>
+
+<br><br>
+
+です。
+
+</div>
+
+<p>
+
+マウスを動かしたり、
+
+アプリを起動したり、
+
+ゲームを動かしたり、
+
+動画を編集したりするとき、
+
+CPUはさまざまな計算を行っています。
+
+</p>
+
+</div>
+
+
+<!-- 人間の脳 -->
+
+<div class="card">
+
+<h2>人間に例えると？</h2>
+
+<p>
+
+PCを人間に例えてみましょう。
+
+</p>
+
+<table>
+
+<tr>
+<th>PC</th>
+<th>人間に例えると</th>
+</tr>
+
+<tr>
+<td>CPU</td>
+<td>脳</td>
+</tr>
+
+<tr>
+<td>GPU</td>
+<td>絵や映像を作る専門家</td>
+</tr>
+
+<tr>
+<td>メモリ</td>
+<td>机</td>
+</tr>
+
+<tr>
+<td>SSD</td>
+<td>本棚・倉庫</td>
+</tr>
+
+<tr>
+<td>マザーボード</td>
+<td>体の神経や道路</td>
+</tr>
+
+<tr>
+<td>電源</td>
+<td>食事から得たエネルギー</td>
+</tr>
+
+</table>
+
+<div class="example">
+
+例えば、
+
+「ゲームを起動してください」
+
+という命令が来たとします。
+
+<br><br>
+
+CPUはその命令を受け取り、
+
+必要な処理を判断して、
+
+他の部品と協力しながらゲームを動かします。
+
+</div>
+
+</div>
+
+
+<!-- CPUの仕事 -->
+
+<div class="card">
+
+<h2>CPUは何をしているの？</h2>
+
+<p>
+
+CPUはPCの中で非常に多くの計算をしています。
+
+</p>
+
+<ul class="big-list">
+
+<li>Windowsを動かす</li>
+
+<li>アプリを起動する</li>
+
+<li>ゲームの計算をする</li>
+
+<li>プログラムを実行する</li>
+
+<li>ファイルを処理する</li>
+
+<li>3DCGの計算をする</li>
+
+<li>動画編集ソフトを動かす</li>
+
+<li>AIの処理を一部担当する</li>
+
+<li>キーボードやマウスからの入力を処理する</li>
+
+<li>GPUなどの部品へ処理を指示する</li>
+
+</ul>
+
+<p>
+
+つまり、
+
+<strong>PCで何かをするとき、CPUはほぼ必ず何らかの仕事をしています。</strong>
+
+</p>
+
+</div>
+
+
+<!-- CPU内部 -->
+
+<div class="card">
+
+<h2>CPUの中には何が入っている？</h2>
+
+<p>
+
+CPUは小さな部品に見えますが、
+
+内部には非常にたくさんの電子回路があります。
+
+</p>
+
+<p>
+
+そして重要なのが、
+
+<strong>コア</strong>
+
+です。
+
+</p>
+
+<div class="cpu-box">
+
+<div class="cpu-core">コア1</div>
+<div class="cpu-core">コア2</div>
+<div class="cpu-core">コア3</div>
+<div class="cpu-core">コア4</div>
+
+<br>
+
+<div class="cpu-core">コア5</div>
+<div class="cpu-core">コア6</div>
+<div class="cpu-core">コア7</div>
+<div class="cpu-core">コア8</div>
+
+</div>
+
+<p>
+
+このように、
+
+1つのCPUの中に複数の「計算する場所」が入っています。
+
+</p>
+
+</div>
+
+
+<!-- コア -->
+
+<div class="card">
+
+<h2>コアって何？</h2>
+
+<p class="big">
+
+コアとは、
+
+「CPUの中にある計算担当者」
+
+のようなものです。
+
+</p>
+
+<div class="example">
+
+例えば、
+
+1人しかいない作業場より、
+
+8人いる作業場のほうが、
+
+同時にたくさんの仕事を進められます。
+
+</div>
+
+<p>
+
+そのため、
+
+<strong>コア数が多いCPUは、複数の処理を同時に行うのが得意</strong>
+
+です。
+
+</p>
+
+<table>
+
+<tr>
+<th>CPU</th>
+<th>コア数の例</th>
+</tr>
+
+<tr>
+<td>4コア</td>
+<td>4人の作業員</td>
+</tr>
+
+<tr>
+<td>6コア</td>
+<td>6人の作業員</td>
+</tr>
+
+<tr>
+<td>8コア</td>
+<td>8人の作業員</td>
+</tr>
+
+<tr>
+<td>12コア</td>
+<td>12人の作業員</td>
+</tr>
+
+</table>
+
+</div>
+
+
+<!-- スレッド -->
+
+<div class="card">
+
+<h2>スレッドって何？</h2>
+
+<p>
+
+CPUの説明で、
+
+<strong>「8コア16スレッド」</strong>
+
+などという言葉を見たことがあるかもしれません。
+
+</p>
+
+<p>
+
+スレッドは、
+
+CPUが同時に処理できる仕事の流れを表す数字として考えると分かりやすいです。
+
+</p>
+
+<div class="point">
+
+今回のRyzen 7 7700Xは、
+
+<br><br>
+
+<strong>8コア16スレッド</strong>
+
+<br><br>
+
+です。
+
+</div>
+
+<p>
+
+つまり、
+
+8個のCPUコアを使って、
+
+16スレッドの処理を扱えます。
+
+</p>
+
+<div class="note">
+
+<strong>注意：</strong>
+
+<br>
+
+「16スレッドだから16人のCPUが入っている」
+
+という意味ではありません。
+
+CPUのコアを効率よく使うための仕組みです。
+
+</div>
+
+</div>
+
+
+<!-- クロック -->
+
+<div class="card">
+
+<h2>クロック周波数って何？</h2>
+
+<p>
+
+CPUの性能表を見ると、
+
+<strong>GHz（ギガヘルツ）</strong>
+
+という数字があります。
+
+</p>
+
+<p>
+
+これは、
+
+CPUがどれくらい速いペースで動作するかを表す数字の一つです。
+
+</p>
+
+<div class="example">
+
+例えば、
+
+<strong>4.0GHz</strong>
+
+なら、
+
+1秒間に約40億回の周期で動作する、
+
+という意味になります。
+
+</div>
+
+<p>
+
+ただし、
+
+<strong>GHzが高ければ必ずCPU全体が高性能というわけではありません。</strong>
+
+</p>
+
+<p>
+
+CPUには、
+
+コア数や設計世代など、
+
+他にも性能を左右する要素があります。
+
+</p>
+
+</div>
+
+
+<!-- ベースクロック -->
+
+<div class="card">
+
+<h2>ベースクロックと最大ブーストクロック</h2>
+
+<p>
+
+CPUには、
+
+<strong>基本的な動作速度</strong>
+
+と、
+
+<strong>必要なときに一時的に高くなる速度</strong>
+
+があります。
+
+</p>
+
+<table>
+
+<tr>
+<th>名称</th>
+<th>簡単な意味</th>
+</tr>
+
+<tr>
+<td>ベースクロック</td>
+<td>基本的な動作速度</td>
+</tr>
+
+<tr>
+<td>ブーストクロック</td>
+<td>条件が整ったときに上がる動作速度</td>
+</tr>
+
+</table>
+
+<p>
+
+Ryzen 7 7700Xの場合、
+
+最大ブーストクロックは
+
+<strong>最大5.4GHz</strong>
+
+です。
+
+</p>
+
+<div class="note">
+
+「常に5.4GHzで動いている」
+
+という意味ではありません。
+
+温度・電力・処理内容などによって動作速度は変わります。
+
+</div>
+
+</div>
+
+
+<!-- キャッシュ -->
+
+<div class="card">
+
+<h2>キャッシュメモリって何？</h2>
+
+<p>
+
+CPUには、
+
+<strong>キャッシュ</strong>
+
+という非常に高速なメモリがあります。
+
+</p>
+
+<p>
+
+CPUがよく使うデータを近くに置いておくことで、
+
+必要なデータをすぐに取り出せるようにします。
+
+</p>
+
+<div class="example">
+
+例えば、
+
+よく使う道具を机の上に置いておけば、
+
+毎回倉庫まで取りに行く必要がありません。
+
+<br><br>
+
+これと似た考え方です。
+
+</div>
+
+<table>
+
+<tr>
+<th>場所</th>
+<th>イメージ</th>
+</tr>
+
+<tr>
+<td>CPUキャッシュ</td>
+<td>机のすぐ横</td>
+</tr>
+
+<tr>
+<td>メモリ</td>
+<td>机</td>
+</tr>
+
+<tr>
+<td>SSD</td>
+<td>本棚・倉庫</td>
+</tr>
+
+</table>
+
+</div>
+
+
+<!-- CPUとメモリ -->
+
+<div class="card">
+
+<h2>CPUとメモリはどう関係している？</h2>
+
+<p>
+
+CPUは、
+
+メモリに置かれているデータを読み取りながら処理します。
+
+</p>
+
+<div class="example">
+
+例えば、
+
+「写真を編集する」
+
+とします。
+
+<br><br>
+
+SSD
+
+↓
+
+写真データを保存
+
+<br><br>
+
+メモリ
+
+↓
+
+現在作業している写真を置く
+
+<br><br>
+
+CPU
+
+↓
+
+計算・処理する
+
+</div>
+
+<p>
+
+このように、
+
+<strong>CPUだけで全部やっているわけではありません。</strong>
+
+</p>
+
+</div>
+
+
+<!-- CPUとGPU -->
+
+<div class="card">
+
+<h2>CPUとGPUは何が違う？</h2>
+
+<p>
+
+CPUとGPUは、
+
+どちらも計算をします。
+
+</p>
+
+<p>
+
+しかし、
+
+<strong>得意な仕事が違います。</strong>
+
+</p>
+
+<table>
+
+<tr>
+<th>CPU</th>
+<th>GPU</th>
+</tr>
+
+<tr>
+<td>いろいろな種類の仕事が得意</td>
+<td>大量の同じような計算が得意</td>
+</tr>
+
+<tr>
+<td>PC全体の処理を担当</td>
+<td>3D・映像・並列計算などが得意</td>
+</tr>
+
+<tr>
+<td>ゲームのAIや物理演算など</td>
+<td>3Dグラフィックの描画など</td>
+</tr>
+
+</table>
+
+<div class="point">
+
+<strong>簡単に言うと</strong>
+
+<br><br>
+
+CPU = 何でもできる司令塔
+
+<br>
+
+GPU = 大量の計算を一気に処理する専門家
+
+</div>
+
+</div>
+
+
+<!-- CPU使用率 -->
+
+<div class="card">
+
+<h2>CPU使用率って何？</h2>
+
+<p>
+
+Windowsのタスクマネージャーなどを見ると、
+
+<strong>CPU使用率</strong>
+
+という数字があります。
+
+</p>
+
+<p>
+
+これは、
+
+<strong>CPUが現在どれくらい仕事をしているか</strong>
+
+を表す目安です。
+
+</p>
+
+<table>
+
+<tr>
+<th>CPU使用率</th>
+<th>イメージ</th>
+</tr>
+
+<tr>
+<td>0～10%</td>
+<td>ほとんど仕事をしていない</td>
+</tr>
+
+<tr>
+<td>30～50%</td>
+<td>ある程度仕事をしている</td>
+</tr>
+
+<tr>
+<td>70～90%</td>
+<td>かなり忙しい</td>
+</tr>
+
+<tr>
+<td>100%</td>
+<td>CPUがほぼ全力で働いている</td>
+</tr>
+
+</table>
+
+<div class="note">
+
+CPU使用率が100%だから、
+
+必ずPCが悪い状態というわけではありません。
+
+重い処理をしているときには、
+
+正常に100%近くになることがあります。
+
+</div>
+
+</div>
+
+
+<!-- CPU温度 -->
+
+<div class="card">
+
+<h2>CPUはなぜ熱くなる？</h2>
+
+<p>
+
+CPUの中には、
+
+非常に大量の電子回路が入っています。
+
+</p>
+
+<p>
+
+電気を使って高速に計算するため、
+
+<strong>熱が発生します。</strong>
+
+</p>
+
+<p>
+
+そのため、
+
+CPUには冷却装置が必要です。
+
+</p>
+
+<div class="point">
+
+CPU
+
+↓
+
+熱が発生
+
+↓
+
+CPUクーラー
+
+↓
+
+熱を逃がす
+
+↓
+
+PCが安定して動作
+
+</div>
+
+<p>
+
+今回のPCでは、
+
+<strong>Thermalright Peerless Assassin 120 SE</strong>
+
+を使用する予定です。
+
+</p>
+
+</div>
+
+
+<!-- CPUグリス -->
+
+<div class="card">
+
+<h2>CPUグリスって何？</h2>
+
+<p>
+
+CPUとCPUクーラーを取り付けるときには、
+
+<strong>CPUグリス</strong>
+
+を使います。
+
+</p>
+
+<p>
+
+CPUとクーラーは、
+
+見た目では平らに見えても、
+
+顕微鏡レベルでは小さな凹凸があります。
+
+</p>
+
+<p>
+
+CPUグリスは、
+
+その隙間を埋めて、
+
+<strong>CPUの熱をクーラーへ伝えやすくする</strong>
+
+役割があります。
+
+</p>
+
+<p>
+
+今回使用予定：
+
+<strong>Arctic MX-6</strong>
+
+</p>
+
+</div>
+
+
+<!-- Ryzen -->
+
+<div class="card">
+
+<h2>Ryzenって何？</h2>
+
+<p>
+
+<strong>Ryzen（ライゼン）</strong>
+
+は、
+
+AMDという会社が作っているCPUのブランドです。
+
+</p>
+
+<p>
+
+CPUには、
+
+AMDだけではなく、
+
+Intelなどのメーカーもあります。
+
+</p>
+
+<table>
+
+<tr>
+<th>メーカー</th>
+<th>代表的なCPUブランド</th>
+</tr>
+
+<tr>
+<td>AMD</td>
+<td>Ryzen</td>
+</tr>
+
+<tr>
+<td>Intel</td>
+<td>Core</td>
+</tr>
+
+</table>
+
+</div>
+
+
+<!-- Ryzenの数字 -->
+
+<div class="card">
+
+<h2>「Ryzen 7 7700X」の数字は何？</h2>
+
+<p>
+
+今回使用するCPUは、
+
+</p>
+
+<div class="cpu-box">
+
+<strong style="font-size:30px;">
+AMD Ryzen 7 7700X
+</strong>
+
+</div>
+
+<p>
+
+この名前には、
+
+それぞれ意味があります。
+
+</p>
+
+<table>
+
+<tr>
+<th>部分</th>
+<th>意味</th>
+</tr>
+
+<tr>
+<td>AMD</td>
+<td>CPUを作っている会社</td>
+</tr>
+
+<tr>
+<td>Ryzen</td>
+<td>AMDのCPUブランド</td>
+</tr>
+
+<tr>
+<td>7</td>
+<td>Ryzenシリーズ内の性能クラス</td>
+</tr>
+
+<tr>
+<td>7700</td>
+<td>CPUのモデル番号</td>
+</tr>
+
+<tr>
+<td>X</td>
+<td>高性能モデルを示すAMDの型番表記</td>
+</tr>
+
+</table>
+
+<div class="warning">
+
+<strong>注意：</strong>
+
+<br>
+
+「7000だから全部が世代」という単純な見方ではありません。
+
+CPUの型番には複数の意味が含まれているため、
+
+製品ごとの仕様を見ることが重要です。
+
+</div>
+
+</div>
+
+
+<!-- Ryzen 3 5 7 9 -->
+
+<div class="card">
+
+<h2>Ryzen 3・5・7・9は何が違う？</h2>
+
+<p>
+
+Ryzenには、
+
+いくつかの性能クラスがあります。
+
+</p>
+
+<table>
+
+<tr>
+<th>シリーズ</th>
+<th>ざっくりした位置づけ</th>
+</tr>
+
+<tr>
+<td>Ryzen 3</td>
+<td>入門・軽い作業向け</td>
+</tr>
+
+<tr>
+<td>Ryzen 5</td>
+<td>一般用途・ゲームなど</td>
+</tr>
+
+<tr>
+<td>Ryzen 7</td>
+<td>ゲーム・制作など高性能用途</td>
+</tr>
+
+<tr>
+<td>Ryzen 9</td>
+<td>より高い処理性能が必要な用途</td>
+</tr>
+
+</table>
+
+<div class="note">
+
+これはあくまで、
+
+<strong>同じ世代の中で比較するときの大まかな目安</strong>
+
+です。
+
+世代やモデルによって性能は変わるため、
+
+「Ryzen 5だから必ずRyzen 7より遅い」
+
+とは限りません。
+
+</div>
+
+</div>
+
+
+<!-- Ryzen 7700X -->
+
+<div class="card">
+
+<h2>今回のCPU「Ryzen 7 7700X」</h2>
+
+<p>
+
+今回の自作PCでは、
+
+<strong>AMD Ryzen 7 7700X</strong>
+
+を採用予定です。
+
+</p>
+
+<table>
+
+<tr>
+<th>項目</th>
+<th>内容</th>
+</tr>
+
+<tr>
+<td>メーカー</td>
+<td>AMD</td>
+</tr>
+
+<tr>
+<td>ブランド</td>
+<td>Ryzen</td>
+</tr>
+
+<tr>
+<td>シリーズ</td>
+<td>Ryzen 7</td>
+</tr>
+
+<tr>
+<td>モデル</td>
+<td>7700X</td>
+</tr>
+
+<tr>
+<td>世代</td>
+<td>Ryzen 7000シリーズ</td>
+</tr>
+
+<tr>
+<td>CPUソケット</td>
+<td>AM5</td>
+</tr>
+
+<tr>
+<td>コア数</td>
+<td>8コア</td>
+</tr>
+
+<tr>
+<td>スレッド数</td>
+<td>16スレッド</td>
+</tr>
+
+<tr>
+<td>最大ブーストクロック</td>
+<td>最大5.4GHz</td>
+</tr>
+
+</table>
+
+</div>
+
+
+<!-- なぜ7700X -->
+
+<div class="card">
+
+<h2>なぜRyzen 7 7700Xを選ぶの？</h2>
+
+<p>
+
+今回のPCは、
+
+普通のインターネット閲覧だけをするPCではありません。
+
+</p>
+
+<p>
+
+主な用途は、
+
+</p>
+
+<ul class="big-list">
+
+<li>3DCG</li>
+
+<li>Blender</li>
+
+<li>ゲーム制作</li>
+
+<li>動画編集</li>
+
+<li>プログラミング</li>
+
+<li>AI</li>
+
+<li>ゲーム</li>
+
+<li>将来的なサーバー用途</li>
+
+</ul>
+
+<p>
+
+です。
+
+</p>
+
+<p>
+
+そのため、
+
+<strong>ある程度高いCPU性能を持つ8コア16スレッドのRyzen 7 7700X</strong>
+
+を採用しています。
+
+</p>
+
+</div>
+
+
+<!-- CPU選び -->
+
+<div class="card">
+
+<h2>CPUを選ぶときに見るポイント</h2>
+
+<ol class="big-list">
+
+<li>
+<strong>コア数</strong><br>
+同時に処理できる仕事量に関係します。
+</li>
+
+<li>
+<strong>スレッド数</strong><br>
+同時に扱える処理の流れに関係します。
+</li>
+
+<li>
+<strong>クロック周波数</strong><br>
+処理速度の重要な要素の一つです。
+</li>
+
+<li>
+<strong>世代・設計</strong><br>
+新しいCPUほど必ず速いわけではありませんが、性能や機能が向上していることがあります。
+</li>
+
+<li>
+<strong>消費電力・発熱</strong><br>
+高性能CPUほど冷却や電源も重要になります。
+</li>
+
+<li>
+<strong>CPUソケット</strong><br>
+マザーボードと対応している必要があります。
+</li>
+
+</ol>
+
+</div>
+
+
+<!-- CPUだけではない -->
+
+<div class="card">
+
+<h2>CPUが強ければPCは全部速くなる？</h2>
+
+<p class="big">
+
+答えは「いいえ」です。
+
+</p>
+
+<p>
+
+PCの性能は、
+
+CPUだけで決まりません。
+
+</p>
+
+<table>
+
+<tr>
+<th>部品</th>
+<th>主な役割</th>
+</tr>
+
+<tr>
+<td>CPU</td>
+<td>全体の計算・処理</td>
+</tr>
+
+<tr>
+<td>GPU</td>
+<td>3D・映像・大量の並列計算</td>
+</tr>
+
+<tr>
+<td>メモリ</td>
+<td>作業中のデータを置く</td>
+</tr>
+
+<tr>
+<td>SSD</td>
+<td>データを保存する</td>
+</tr>
+
+<tr>
+<td>マザーボード</td>
+<td>各部品を接続する</td>
+</tr>
+
+</table>
+
+<div class="point">
+
+<strong>
+
+PCは「部品全員で仕事をするチーム」
+
+です。
+
+</strong>
+
+</div>
+
+</div>
+
+
+<!-- 初心者まとめ -->
+
+<div class="card">
+
+<h2>初心者向けまとめ</h2>
+
+<p class="big">
+
+CPUは、
+
+<strong>PCの計算や処理を担当する中心的な部品</strong>
+
+です。
+
+</p>
+
+<p>
+
+CPUの中には、
+
+複数の<strong>コア</strong>があります。
+
+</p>
+
+<p>
+
+コアが多いと、
+
+複数の仕事を同時に処理しやすくなります。
+
+</p>
+
+<p>
+
+<strong>GHz</strong>はCPUの動作速度を表す重要な数字の一つです。
+
+</p>
+
+<p>
+
+<strong>キャッシュ</strong>は、
+
+CPUがよく使うデータをすぐ取り出せるようにする高速な記憶領域です。
+
+</p>
+
+<p>
+
+そして、
+
+<strong>CPUだけでPCが動いているわけではありません。</strong>
+
+</p>
+
+<p>
+
+GPU、メモリ、SSD、マザーボードなどと協力して、
+
+1台のPCとして動作しています。
+
+</p>
+
+<div class="point">
+
+<strong>
+
+CPU = PCの頭脳・司令塔
+
+</strong>
+
+</div>
+
+</div>
+
+
+<!-- 覚える -->
+
+<div class="card">
+
+<h2>これだけは覚えておこう</h2>
+
+<ol class="big-list">
+
+<li>
+<strong>CPUはPCの計算や処理をする中心部品</strong>
+</li>
+
+<li>
+<strong>CPUの中には複数のコアがある</strong>
+</li>
+
+<li>
+<strong>コア数が多いほど複数の処理を同時に行いやすい</strong>
+</li>
+
+<li>
+<strong>GHzはCPUの動作速度を表す重要な数字の一つ</strong>
+</li>
+
+<li>
+<strong>CPUとGPUは得意な仕事が違う</strong>
+</li>
+
+<li>
+<strong>CPUとマザーボードには対応する規格がある</strong>
+</li>
+
+<li>
+<strong>Ryzen 7 7700Xは8コア16スレッドのCPU</strong>
+</li>
+
+</ol>
+
+</div>
+
+
+</div>
+
+
+<footer>
+
+自作PC構成解説｜CPU編
+
+</footer>
+
+
+</body>
+</html>

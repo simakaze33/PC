@@ -1,0 +1,1783 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>PC電源ユニットとは？</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family:"Yu Gothic","Meiryo",sans-serif;
+    background:#f3f5f7;
+    color:#222;
+    line-height:1.9;
+}
+
+header{
+    background:linear-gradient(90deg,#263238,#546e7a);
+    color:white;
+    text-align:center;
+    padding:45px 20px;
+}
+
+header h1{
+    margin:0;
+    font-size:40px;
+}
+
+header p{
+    font-size:18px;
+}
+
+.container{
+    width:92%;
+    max-width:1200px;
+    margin:auto;
+    padding:30px 0;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    padding:28px;
+    margin-bottom:28px;
+    box-shadow:0 4px 12px rgba(0,0,0,.12);
+}
+
+.card h2{
+    color:#37474f;
+    border-left:8px solid #546e7a;
+    padding-left:15px;
+}
+
+.card h3{
+    color:#455a64;
+    margin-top:28px;
+}
+
+.big{
+    font-size:22px;
+    font-weight:bold;
+}
+
+.point{
+    background:#eceff1;
+    border-left:6px solid #607d8b;
+    padding:18px;
+    margin:20px 0;
+    border-radius:8px;
+}
+
+.note{
+    background:#fff8dc;
+    border-left:6px solid #ff9800;
+    padding:18px;
+    margin:20px 0;
+    border-radius:8px;
+}
+
+.warning{
+    background:#ffebee;
+    border-left:6px solid #f44336;
+    padding:18px;
+    margin:20px 0;
+    border-radius:8px;
+}
+
+.good{
+    background:#e8f5e9;
+    border-left:6px solid #4caf50;
+    padding:18px;
+    margin:20px 0;
+    border-radius:8px;
+}
+
+.example{
+    background:#f5f5f5;
+    border:1px solid #ddd;
+    padding:18px;
+    margin:20px 0;
+    border-radius:8px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin:20px 0;
+}
+
+th{
+    background:#455a64;
+    color:white;
+    padding:13px;
+}
+
+td{
+    border:1px solid #ddd;
+    padding:13px;
+    vertical-align:top;
+}
+
+ul,ol{
+    padding-left:28px;
+}
+
+li{
+    margin:8px 0;
+}
+
+.diagram{
+    background:#fafafa;
+    border:2px solid #ddd;
+    border-radius:15px;
+    padding:25px;
+    text-align:center;
+}
+
+.box{
+    background:white;
+    border:2px solid #90a4ae;
+    border-radius:10px;
+    padding:18px;
+    margin:12px auto;
+    max-width:650px;
+}
+
+.electricity{
+    background:#fff3e0;
+    border:2px solid #ff9800;
+    border-radius:10px;
+    padding:18px;
+    font-weight:bold;
+}
+
+.psu{
+    background:#263238;
+    color:white;
+    border-radius:12px;
+    padding:25px;
+    max-width:650px;
+    margin:15px auto;
+}
+
+.good-table{
+    background:#e8f5e9;
+}
+
+.color-policy{
+    background:#f5f5f5;
+    border:3px solid #455a64;
+    border-radius:15px;
+    padding:25px;
+}
+
+footer{
+    text-align:center;
+    background:#37474f;
+    color:white;
+    padding:25px;
+    margin-top:40px;
+}
+
+@media(max-width:700px){
+
+    header h1{
+        font-size:30px;
+    }
+
+    .card{
+        padding:20px;
+    }
+
+    table{
+        font-size:14px;
+    }
+
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<header>
+
+<h1>PCの電源ユニットって何？</h1>
+
+<p>
+コンセントの電気をPCが使える電気に変える「PCの電気係」
+</p>
+
+</header>
+
+
+<div class="container">
+
+
+<!-- 基本 -->
+
+<div class="card">
+
+<h2>まず、電源ユニットを一言でいうと？</h2>
+
+<p class="big">
+
+電源ユニットは、
+
+<strong>コンセントから来た電気をPCの各部品に届ける装置</strong>
+
+です。
+
+</p>
+
+<p>
+
+英語では、
+
+<strong>Power Supply Unit</strong>
+
+といい、
+
+略して
+
+<strong>PSU</strong>
+
+と呼びます。
+
+</p>
+
+<div class="point">
+
+<strong>
+
+電源ユニット ＝ PCの「電気を配る係」
+
+</strong>
+
+</div>
+
+<p>
+
+CPU・GPU・マザーボード・SSD・ケースファンなど、
+
+PCのほぼすべての部品は電気がないと動きません。
+
+</p>
+
+</div>
+
+
+<!-- 家に例える -->
+
+<div class="card">
+
+<h2>家に例えると分かりやすい</h2>
+
+<table>
+
+<tr>
+<th>PC</th>
+<th>家に例えると</th>
+</tr>
+
+<tr>
+<td>電源ユニット</td>
+<td>電気を家の中へ配る設備</td>
+</tr>
+
+<tr>
+<td>マザーボード</td>
+<td>家の配線・土台</td>
+</tr>
+
+<tr>
+<td>CPU</td>
+<td>頭脳</td>
+</tr>
+
+<tr>
+<td>GPU</td>
+<td>高性能な作業機械</td>
+</tr>
+
+<tr>
+<td>RAM</td>
+<td>作業机</td>
+</tr>
+
+<tr>
+<td>SSD・HDD</td>
+<td>倉庫</td>
+</tr>
+
+<tr>
+<td>ケースファン</td>
+<td>換気扇</td>
+</tr>
+
+</table>
+
+</div>
+
+
+<!-- 電気の流れ -->
+
+<div class="card">
+
+<h2>電気はどこから来る？</h2>
+
+<div class="diagram">
+
+<div class="electricity">
+
+家庭のコンセント
+
+<br>
+
+100Vの交流電源
+
+</div>
+
+<div>
+
+↓
+
+</div>
+
+<div class="psu">
+
+<strong>電源ユニット（PSU）</strong>
+
+<br><br>
+
+家庭用の電気を、
+
+PCが利用できる電気へ変換
+
+</div>
+
+<div>
+
+↓
+
+</div>
+
+<div class="box">
+
+<strong>マザーボード</strong>
+
+<br>
+CPU・RAM・SSDなどへ電力を供給
+
+</div>
+
+<div>
+
+＋
+
+</div>
+
+<div class="box">
+
+<strong>GPU</strong>
+
+<br>
+グラフィックボードへ電力を供給
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- AC DC -->
+
+<div class="card">
+
+<h2>「100VをそのままPCに入れる」のではない</h2>
+
+<p>
+
+家庭のコンセントから来る電気は、
+
+<strong>交流（AC）</strong>
+
+です。
+
+</p>
+
+<p>
+
+一方、
+
+PCの電子部品が主に使用するのは、
+
+<strong>直流（DC）</strong>
+
+です。
+
+</p>
+
+<p>
+
+そのため電源ユニットが、
+
+</p>
+
+<div class="point">
+
+<strong>
+
+家庭の交流（AC）
+
+↓
+
+電源ユニット
+
+↓
+
+PCで使える直流（DC）
+
+</strong>
+
+</div>
+
+<p>
+
+という変換を行います。
+
+</p>
+
+<div class="example">
+
+つまり電源ユニットは、
+
+単純な「電池」ではありません。
+
+<br><br>
+
+<strong>
+
+電気を変換し、必要な電圧にして、
+
+PC各部へ安全に供給する装置
+
+</strong>
+
+です。
+
+</div>
+
+</div>
+
+
+<!-- W -->
+
+<div class="card">
+
+<h2>「750W」って何？</h2>
+
+<p class="big">
+
+電源ユニットには、
+
+<strong>750W・850W・1000W</strong>
+
+などの数字があります。
+
+</p>
+
+<p>
+
+これは、
+
+<strong>電源ユニットが供給できる電力の目安</strong>
+
+です。
+
+</p>
+
+<p>
+
+Wは、
+
+<strong>ワット（Watt）</strong>
+
+という単位です。
+
+</p>
+
+<div class="example">
+
+例えば、
+
+750Wの電源なら、
+
+PCが必要とする電力を最大でおよそ750Wクラスまで供給できます。
+
+</div>
+
+</div>
+
+
+<!-- 大きければ良い？ -->
+
+<div class="card">
+
+<h2>「1000Wなら750Wより必ず良い？」</h2>
+
+<p>
+
+そうとは限りません。
+
+</p>
+
+<p>
+
+PCが500Wしか使わないのに、
+
+必要以上に大きな電源を選んでも、
+
+必ずしもPCが速くなるわけではありません。
+
+</p>
+
+<table>
+
+<tr>
+<th>容量</th>
+<th>イメージ</th>
+</tr>
+
+<tr>
+<td>500W</td>
+<td>比較的小規模なPC向け</td>
+</tr>
+
+<tr>
+<td>650W</td>
+<td>中～高性能PC向け</td>
+</tr>
+
+<tr>
+<td>750W</td>
+<td>高性能GPUを使うPCに使いやすい</td>
+</tr>
+
+<tr>
+<td>850W</td>
+<td>さらに余裕を持たせたい場合</td>
+</tr>
+
+<tr>
+<td>1000W以上</td>
+<td>非常に高性能なGPU・CPUなどを使う構成向け</td>
+</tr>
+
+</table>
+
+<div class="good">
+
+今回のPCでは、
+
+<strong>750Wを採用予定</strong>
+
+です。
+
+</div>
+
+</div>
+
+
+<!-- 今回 -->
+
+<div class="card">
+
+<h2>今回のPCはなぜ750W？</h2>
+
+<p>
+
+今回の構成は、
+
+</p>
+
+<ul>
+
+<li>Ryzen 7 7700X</li>
+
+<li>RTX 4070を第一候補</li>
+
+<li>DDR5 32GB</li>
+
+<li>NVMe SSD</li>
+
+<li>HDD</li>
+
+<li>ケースファン</li>
+
+<li>その他USB機器</li>
+
+</ul>
+
+<p>
+
+という、
+
+比較的高性能なPCです。
+
+</p>
+
+<p>
+
+そこで、
+
+<strong>750Wクラス</strong>
+
+の電源を採用します。
+
+</p>
+
+<div class="good">
+
+<strong>
+
+750Wなら、
+
+今回の構成に十分な余裕を持たせやすい容量です。
+
+</strong>
+
+</div>
+
+<div class="note">
+
+将来、さらに消費電力の大きいGPUへ交換する場合は、
+
+その時点で必要電力を改めて確認します。
+
+</div>
+
+</div>
+
+
+<!-- 電源容量計算 -->
+
+<div class="card">
+
+<h2>PCの電力は何で決まる？</h2>
+
+<p>
+
+PC全体の消費電力は、
+
+主に以下の部品によって決まります。
+
+</p>
+
+<table>
+
+<tr>
+<th>部品</th>
+<th>電力への影響</th>
+</tr>
+
+<tr>
+<td>GPU</td>
+<td><strong>非常に大きい</strong></td>
+</tr>
+
+<tr>
+<td>CPU</td>
+<td><strong>大きい</strong></td>
+</tr>
+
+<tr>
+<td>SSD</td>
+<td>比較的小さい</td>
+</tr>
+
+<tr>
+<td>HDD</td>
+<td>比較的小さい</td>
+</tr>
+
+<tr>
+<td>RAM</td>
+<td>比較的小さい</td>
+</tr>
+
+<tr>
+<td>ケースファン</td>
+<td>小さい</td>
+</tr>
+
+<tr>
+<td>USB機器</td>
+<td>機器によって異なる</td>
+</tr>
+
+</table>
+
+<div class="point">
+
+<strong>
+
+特にGPUとCPUが、
+
+電源容量を決めるうえで重要です。
+
+</strong>
+
+</div>
+
+</div>
+
+
+<!-- 余裕 -->
+
+<div class="card">
+
+<h2>電源容量には「余裕」を持たせる</h2>
+
+<p>
+
+PCが最大で500W程度を使うからといって、
+
+500Wぴったりの電源を選ぶ必要はありません。
+
+</p>
+
+<p>
+
+将来のパーツ交換や、
+
+瞬間的な電力消費なども考えて、
+
+余裕を持たせます。
+
+</p>
+
+<div class="point">
+
+<strong>
+
+必要電力
+
+＜
+
+電源容量
+
+</strong>
+
+</div>
+
+<p>
+
+となるようにするのが基本です。
+
+</p>
+
+</div>
+
+
+<!-- 80 PLUS -->
+
+<div class="card">
+
+<h2>80 PLUSって何？</h2>
+
+<p>
+
+電源ユニットには、
+
+<strong>80 PLUS</strong>
+
+という表示があります。
+
+</p>
+
+<p>
+
+これは、
+
+<strong>電源の変換効率</strong>
+
+についての認証制度です。
+
+</p>
+
+<table>
+
+<tr>
+<th>ランク</th>
+<th>大まかな位置づけ</th>
+</tr>
+
+<tr>
+<td>80 PLUS</td>
+<td>基本的な効率</td>
+</tr>
+
+<tr>
+<td>Bronze</td>
+<td>比較的標準的</td>
+</tr>
+
+<tr>
+<td>Silver</td>
+<td>Bronzeより高効率</td>
+</tr>
+
+<tr>
+<td>Gold</td>
+<td>高効率</td>
+</tr>
+
+<tr>
+<td>Platinum</td>
+<td>非常に高効率</td>
+</tr>
+
+<tr>
+<td>Titanium</td>
+<td>非常に高い効率を目指した最高ランク</td>
+</tr>
+
+</table>
+
+<div class="good">
+
+今回のような高性能PCでは、
+
+<strong>80 PLUS Goldクラス</strong>
+
+を目安にすると選びやすいです。
+
+</div>
+
+</div>
+
+
+<!-- 効率 -->
+
+<div class="card">
+
+<h2>「効率が良い」ってどういうこと？</h2>
+
+<p>
+
+例えば、
+
+電源ユニットに100Wの電力が入ってきても、
+
+その100WすべてがPC部品に届くわけではありません。
+
+</p>
+
+<p>
+
+変換するときに、
+
+一部が熱などとして失われます。
+
+</p>
+
+<div class="example">
+
+<strong>
+
+効率が高い電源
+
+＝
+
+電気を無駄にしにくい電源
+
+</strong>
+
+</div>
+
+<p>
+
+効率が高いほど、
+
+電力の無駄や発熱を抑えやすくなります。
+
+</p>
+
+</div>
+
+
+<!-- 12V -->
+
+<div class="card">
+
+<h2>「12V」って何？</h2>
+
+<p>
+
+PC電源の仕様を見ると、
+
+<strong>+12V</strong>
+
+という数字が出てきます。
+
+</p>
+
+<p>
+
+これは電源ユニットが、
+
+12V系統でどれだけ電力を供給できるかを見るための重要な項目です。
+
+</p>
+
+<p>
+
+CPUやGPUなど、
+
+消費電力の大きい部品では、
+
+12V系統が特に重要です。
+
+</p>
+
+<div class="point">
+
+<strong>
+
+電源を見るときは、
+
+「750W」という数字だけではなく、
+
+12V出力なども確認します。
+
+</strong>
+
+</div>
+
+</div>
+
+
+<!-- コネクタ -->
+
+<div class="card">
+
+<h2>電源からはたくさんのケーブルが出ている</h2>
+
+<p>
+
+電源ユニットからは、
+
+いろいろなケーブルが伸びています。
+
+</p>
+
+<table>
+
+<tr>
+<th>ケーブル</th>
+<th>主な接続先</th>
+</tr>
+
+<tr>
+<td>24ピン ATX</td>
+<td>マザーボード</td>
+</tr>
+
+<tr>
+<td>CPU 8ピン / EPS</td>
+<td>CPU用電源</td>
+</tr>
+
+<tr>
+<td>PCIe電源</td>
+<td>GPUなど</td>
+</tr>
+
+<tr>
+<td>12V-2x6</td>
+<td>対応する新世代GPUなど</td>
+</tr>
+
+<tr>
+<td>SATA電源</td>
+<td>SATA SSD・HDDなど</td>
+</tr>
+
+<tr>
+<td>Peripheral / Molex</td>
+<td>一部の古い機器やアクセサリーなど</td>
+</tr>
+
+</table>
+
+</div>
+
+
+<!-- GPU -->
+
+<div class="card">
+
+<h2>GPUには専用の電源が必要なことがある</h2>
+
+<p>
+
+高性能なGPUは、
+
+マザーボードから供給される電力だけでは足りない場合があります。
+
+</p>
+
+<p>
+
+そのため、
+
+電源ユニットからGPUへ、
+
+<strong>専用の電源ケーブル</strong>
+
+を接続します。
+
+</p>
+
+<div class="warning">
+
+<strong>
+
+GPUの補助電源コネクタは、
+
+GPUと電源ユニットの両方が対応しているものを使用します。
+
+</strong>
+
+</div>
+
+</div>
+
+
+<!-- ATX 3 -->
+
+<div class="card">
+
+<h2>ATX 3.xって何？</h2>
+
+<p>
+
+最近の電源ユニットには、
+
+<strong>ATX 3.0</strong>
+
+や
+
+<strong>ATX 3.1</strong>
+
+などの規格があります。
+
+</p>
+
+<p>
+
+新しい世代のGPUでは、
+
+短時間だけ大きな電力を要求することがあります。
+
+</p>
+
+<p>
+
+ATX 3.xでは、
+
+こうした現代のPCパーツの電力特性を考慮した設計になっています。
+
+</p>
+
+<div class="good">
+
+<strong>
+
+RTX 4070などの比較的新しいGPUを使うなら、
+
+ATX 3.x対応電源を選ぶメリットがあります。
+
+</strong>
+
+</div>
+
+</div>
+
+
+<!-- 12V2x6 -->
+
+<div class="card">
+
+<h2>12V-2x6って何？</h2>
+
+<p>
+
+新しいGPUでは、
+
+<strong>12V-2x6</strong>
+
+という電源コネクタが使われることがあります。
+
+</p>
+
+<p>
+
+以前の12VHPWRを改良した新しいタイプのGPU用電源コネクタです。
+
+</p>
+
+<p>
+
+1本のケーブルで、
+
+高性能GPUへ大きな電力を供給できます。
+
+</p>
+
+<div class="note">
+
+GPUと電源のコネクタが合わない場合は、
+
+メーカーが指定する正しいケーブルや変換方法を使用します。
+
+</div>
+
+</div>
+
+
+<!-- フルプラグイン -->
+
+<div class="card">
+
+<h2>フルプラグイン電源とは？</h2>
+
+<p>
+
+電源ユニットには、
+
+<strong>必要なケーブルだけを取り付けるタイプ</strong>
+
+があります。
+
+</p>
+
+<p>
+
+これを、
+
+<strong>フルプラグイン</strong>
+
+と呼びます。
+
+</p>
+
+<div class="example">
+
+例えば、
+
+HDDを使わないなら、
+
+不要なSATA電源ケーブルを接続しない、
+
+という使い方ができます。
+
+</div>
+
+<div class="good">
+
+<strong>
+
+ケーブルが少なくなるため、
+
+PC内部を整理しやすいのがメリットです。
+
+</strong>
+
+</div>
+
+</div>
+
+
+<!-- 保護機能 -->
+
+<div class="card">
+
+<h2>電源には安全装置が入っている</h2>
+
+<p>
+
+電源ユニットは、
+
+ただ電気を送るだけではありません。
+
+</p>
+
+<p>
+
+異常が起きたときに、
+
+PCを保護するための機能があります。
+
+</p>
+
+<table>
+
+<tr>
+<th>保護機能</th>
+<th>意味</th>
+</tr>
+
+<tr>
+<td>OCP</td>
+<td>電流が多すぎる場合に保護</td>
+</tr>
+
+<tr>
+<td>OVP</td>
+<td>電圧が高すぎる場合に保護</td>
+</tr>
+
+<tr>
+<td>UVP</td>
+<td>電圧が低すぎる場合に保護</td>
+</tr>
+
+<tr>
+<td>OPP</td>
+<td>電力が大きすぎる場合に保護</td>
+</tr>
+
+<tr>
+<td>OTP</td>
+<td>温度が高すぎる場合に保護</td>
+</tr>
+
+<tr>
+<td>SCP</td>
+<td>ショートした場合に保護</td>
+</tr>
+
+</table>
+
+<div class="point">
+
+<strong>
+
+電源は、
+
+「電気を送る」だけでなく、
+
+「異常からPCを守る」役割もあります。
+
+</strong>
+
+</div>
+
+</div>
+
+
+<!-- 中古 -->
+
+<div class="card">
+
+<h2>電源の中古品はどうする？</h2>
+
+<p>
+
+電源ユニットは、
+
+中古品を積極的に選ぶことはおすすめしません。
+
+</p>
+
+<p>
+
+電源はPC全体へ電気を供給する重要部品です。
+
+</p>
+
+<p>
+
+また、
+
+電源には経年劣化があります。
+
+</p>
+
+<div class="warning">
+
+<strong>
+
+今回のPCでは、
+
+電源ユニットは新品を使用する方針です。
+
+</strong>
+
+</div>
+
+</div>
+
+
+<!-- 電源故障 -->
+
+<div class="card">
+
+<h2>電源が故障するとどうなる？</h2>
+
+<p>
+
+電源が故障すると、
+
+PC全体に影響する可能性があります。
+
+</p>
+
+<ul>
+
+<li>PCの電源が入らない</li>
+
+<li>突然シャットダウンする</li>
+
+<li>再起動を繰り返す</li>
+
+<li>負荷をかけると動作が不安定になる</li>
+
+</ul>
+
+<p>
+
+そのため、
+
+<strong>CPUやGPUだけでなく、電源も品質を重視する</strong>
+
+ことが大切です。
+
+</p>
+
+</div>
+
+
+<!-- 電源容量の目安 -->
+
+<div class="card">
+
+<h2>初心者向け：電源容量の目安</h2>
+
+<table>
+
+<tr>
+<th>PCの種類</th>
+<th>目安</th>
+</tr>
+
+<tr>
+<td>事務・ネット中心</td>
+<td>300～500W程度</td>
+</tr>
+
+<tr>
+<td>軽いゲームPC</td>
+<td>500～650W程度</td>
+</tr>
+
+<tr>
+<td>中～高性能ゲーミングPC</td>
+<td>650～750W程度</td>
+</tr>
+
+<tr>
+<td>高性能GPU搭載PC</td>
+<td>750～850W以上</td>
+</tr>
+
+<tr>
+<td>非常に高性能なPC</td>
+<td>850～1000W以上</td>
+</tr>
+
+</table>
+
+<div class="note">
+
+これはあくまで大まかな目安です。
+
+実際には、
+
+<strong>使用するCPU・GPU・その他の部品をもとに必要容量を計算します。</strong>
+
+</div>
+
+</div>
+
+
+<!-- 750W -->
+
+<div class="card">
+
+<h2>今回の採用電源</h2>
+
+<div class="psu">
+
+<h2 style="color:white;border:0;padding:0;">
+
+MSI MAG A750GL PCIE5
+
+</h2>
+
+<p>
+
+<strong>750Wクラス</strong>
+
+</p>
+
+<p>
+
+今回のPCの電源ユニット候補
+
+</p>
+
+</div>
+
+<table>
+
+<tr>
+<th>項目</th>
+<th>今回の方針</th>
+</tr>
+
+<tr>
+<td>メーカー</td>
+<td>MSI</td>
+</tr>
+
+<tr>
+<td>製品</td>
+<td>MAG A750GL PCIE5</td>
+</tr>
+
+<tr>
+<td>容量</td>
+<td>750W</td>
+</tr>
+
+<tr>
+<td>用途</td>
+<td>3DCG・ゲーム制作・動画編集・AIなど</td>
+</tr>
+
+<tr>
+<td>GPU</td>
+<td>RTX 4070を第一候補</td>
+</tr>
+
+<tr>
+<td>中古</td>
+<td><strong>使用しない</strong></td>
+</tr>
+
+</table>
+
+</div>
+
+
+<!-- 色 -->
+
+<div class="card">
+
+<h2>電源の色もPC全体に合わせる</h2>
+
+<p>
+
+今回のPCは、
+
+他の機器の色を
+
+<strong>白・黒</strong>
+
+に統一する方針です。
+
+</p>
+
+<p>
+
+電源ユニットは、
+
+ケースの中に隠れることが多い部品ですが、
+
+内部を見せるケースでは色も見える場合があります。
+
+</p>
+
+<div class="color-policy">
+
+<strong>
+
+ケース・GPU・RAM・ファン・CPUクーラー・電源などを、
+
+白または黒を基本として統一します。
+
+</strong>
+
+</div>
+
+</div>
+
+
+<!-- 選び方 -->
+
+<div class="card">
+
+<h2>初心者が電源を選ぶ順番</h2>
+
+<ol>
+
+<li>
+<strong>必要な電源容量を確認する</strong>
+</li>
+
+<li>
+<strong>CPU・GPUの消費電力を確認する</strong>
+</li>
+
+<li>
+<strong>容量に余裕を持たせる</strong>
+</li>
+
+<li>
+<strong>80 PLUSなどの効率を確認する</strong>
+</li>
+
+<li>
+<strong>ATX 3.x対応を確認する</strong>
+</li>
+
+<li>
+<strong>GPU用電源コネクタを確認する</strong>
+</li>
+
+<li>
+<strong>保護機能を確認する</strong>
+</li>
+
+<li>
+<strong>信頼できるメーカー・製品を選ぶ</strong>
+</li>
+
+<li>
+<strong>新品を選ぶ</strong>
+</li>
+
+</ol>
+
+</div>
+
+
+<!-- よくある間違い -->
+
+<div class="card">
+
+<h2>初心者がやりがちな間違い</h2>
+
+<table>
+
+<tr>
+<th>間違い</th>
+<th>正しくは</th>
+</tr>
+
+<tr>
+<td>W数が大きければ何でもいい</td>
+<td>必要容量・品質・コネクタなども確認する</td>
+</tr>
+
+<tr>
+<td>安ければいい</td>
+<td>電源は品質を重視する</td>
+</tr>
+
+<tr>
+<td>中古でも問題ない</td>
+<td>今回のPCでは新品を使用する</td>
+</tr>
+
+<tr>
+<td>GPUの電源ケーブルは何でもいい</td>
+<td>GPUと電源に対応した正しいケーブルを使う</td>
+</tr>
+
+<tr>
+<td>750WならどんなPCでも大丈夫</td>
+<td>CPU・GPUなどによって必要容量は変わる</td>
+</tr>
+
+<tr>
+<td>電源が大きければPCが速くなる</td>
+<td>電源容量そのものはPC性能を直接上げない</td>
+</tr>
+
+</table>
+
+</div>
+
+
+<!-- まとめ -->
+
+<div class="card">
+
+<h2>初心者向けまとめ</h2>
+
+<p class="big">
+
+電源ユニットは、
+
+<strong>PCに安全に電気を届ける「電気係」</strong>
+
+です。
+
+</p>
+
+<ul>
+
+<li>
+<strong>家庭の100V交流をPC用の電気へ変換する</strong>
+</li>
+
+<li>
+<strong>CPU・GPU・マザーボードなどへ電力を送る</strong>
+</li>
+
+<li>
+<strong>電源容量はW（ワット）で表す</strong>
+</li>
+
+<li>
+<strong>容量には余裕を持たせる</strong>
+</li>
+
+<li>
+<strong>80 PLUSは電源効率の目安</strong>
+</li>
+
+<li>
+<strong>CPUとGPUは特に電力を消費する</strong>
+</li>
+
+<li>
+<strong>GPUには専用の電源ケーブルが必要な場合がある</strong>
+</li>
+
+<li>
+<strong>ATX 3.x対応は新しいGPUとの組み合わせで有利</strong>
+</li>
+
+<li>
+<strong>保護機能も重要</strong>
+</li>
+
+<li>
+<strong>電源は新品を選ぶ</strong>
+</li>
+
+<li>
+<strong>今回の構成では750Wクラスを採用</strong>
+</li>
+
+</ul>
+
+<div class="point">
+
+<strong>
+
+今回の採用予定：
+
+<br><br>
+
+MSI MAG A750GL PCIE5
+
+<br><br>
+
+750Wクラス
+
+<br><br>
+
+GPUはRTX 4070を第一候補
+
+<br><br>
+
+電源は新品を使用
+
+</strong>
+
+</div>
+
+</div>
+
+
+<!-- 最後 -->
+
+<div class="card">
+
+<h2>これだけ覚えておけばOK</h2>
+
+<p class="big">
+
+<strong>
+
+電源ユニットは、
+
+「PCに電気を送るだけの箱」ではありません。
+
+</strong>
+
+</p>
+
+<p>
+
+コンセントから来た電気を変換し、
+
+必要な電圧で各部品へ届け、
+
+異常があればPCを保護する、
+
+<strong>PC全体を支える重要な部品</strong>
+
+です。
+
+</p>
+
+<div class="good">
+
+<strong>
+
+CPUやGPUだけにお金をかけるのではなく、
+
+電源もしっかりした製品を選ぶことが大切です。
+
+</strong>
+
+</div>
+
+</div>
+
+
+</div>
+
+
+<footer>
+
+自作PC構成解説｜電源ユニット編
+
+</footer>
+
+
+</body>
+</html>

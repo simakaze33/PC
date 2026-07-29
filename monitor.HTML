@@ -1,0 +1,1778 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>モニターとは？</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family:"Yu Gothic","Meiryo",sans-serif;
+    background:#f3f5f7;
+    color:#222;
+    line-height:1.9;
+}
+
+header{
+    background:linear-gradient(90deg,#263238,#607d8b);
+    color:white;
+    text-align:center;
+    padding:45px 20px;
+}
+
+header h1{
+    margin:0;
+    font-size:40px;
+}
+
+header p{
+    font-size:18px;
+}
+
+.container{
+    width:92%;
+    max-width:1200px;
+    margin:auto;
+    padding:30px 0;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    padding:28px;
+    margin-bottom:28px;
+    box-shadow:0 4px 12px rgba(0,0,0,.12);
+}
+
+.card h2{
+    color:#37474f;
+    border-left:8px solid #607d8b;
+    padding-left:15px;
+}
+
+.card h3{
+    color:#455a64;
+    margin-top:28px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin:20px 0;
+}
+
+th{
+    background:#455a64;
+    color:white;
+    padding:13px;
+}
+
+td{
+    border:1px solid #ddd;
+    padding:13px;
+    vertical-align:top;
+}
+
+.point{
+    background:#e3f2fd;
+    border-left:6px solid #2196f3;
+    padding:18px;
+    margin:20px 0;
+    border-radius:8px;
+}
+
+.note{
+    background:#fff8dc;
+    border-left:6px solid #ff9800;
+    padding:18px;
+    margin:20px 0;
+    border-radius:8px;
+}
+
+.good{
+    background:#e8f5e9;
+    border-left:6px solid #4caf50;
+    padding:18px;
+    margin:20px 0;
+    border-radius:8px;
+}
+
+.warning{
+    background:#ffebee;
+    border-left:6px solid #f44336;
+    padding:18px;
+    margin:20px 0;
+    border-radius:8px;
+}
+
+.example{
+    background:#f5f5f5;
+    border:1px solid #ddd;
+    padding:18px;
+    margin:20px 0;
+    border-radius:8px;
+}
+
+.big{
+    font-size:22px;
+    font-weight:bold;
+}
+
+.diagram{
+    background:#fafafa;
+    border:2px solid #ddd;
+    border-radius:15px;
+    padding:25px;
+    text-align:center;
+}
+
+.monitor{
+    width:80%;
+    max-width:700px;
+    margin:20px auto;
+    border:12px solid #222;
+    border-radius:12px;
+    background:#111;
+    color:white;
+    padding:40px 10px;
+    box-sizing:border-box;
+}
+
+.monitor-stand{
+    width:80px;
+    height:70px;
+    background:#333;
+    margin:auto;
+}
+
+.monitor-base{
+    width:220px;
+    height:15px;
+    background:#333;
+    border-radius:20px;
+    margin:auto;
+}
+
+.spec{
+    font-size:24px;
+    font-weight:bold;
+    text-align:center;
+    margin:20px;
+}
+
+footer{
+    text-align:center;
+    background:#37474f;
+    color:white;
+    padding:25px;
+    margin-top:40px;
+}
+
+@media(max-width:700px){
+
+    header h1{
+        font-size:30px;
+    }
+
+    .card{
+        padding:20px;
+    }
+
+    table{
+        font-size:14px;
+    }
+
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<header>
+
+<h1>モニターって何？</h1>
+
+<p>
+PCの映像を目で見るための「画面」
+</p>
+
+</header>
+
+
+<div class="container">
+
+
+<!-- 基本 -->
+
+<div class="card">
+
+<h2>まず、モニターを一言でいうと？</h2>
+
+<p class="big">
+
+モニターは、
+
+<strong>PCが作った映像を人間に見せるための画面</strong>
+
+です。
+
+</p>
+
+<p>
+
+PCの中では、
+
+CPUやGPUがゲームや3DCGなどを計算しています。
+
+</p>
+
+<p>
+
+しかし、
+
+計算しただけでは人間には見えません。
+
+</p>
+
+<div class="point">
+
+<strong>
+
+GPU → モニター → 人間の目
+
+</strong>
+
+</div>
+
+<p>
+
+という流れで、
+
+PCの中で作られた映像を見ることができます。
+
+</p>
+
+</div>
+
+
+<!-- テレビとの違い -->
+
+<div class="card">
+
+<h2>テレビとモニターは何が違う？</h2>
+
+<p>
+
+見た目は似ていますが、
+
+目的が少し違います。
+
+</p>
+
+<table>
+
+<tr>
+<th>モニター</th>
+<th>テレビ</th>
+</tr>
+
+<tr>
+<td>
+PC・ゲーム機などの映像を表示することが得意
+</td>
+
+<td>
+テレビ放送を見ることが主な目的
+</td>
+</tr>
+
+<tr>
+<td>
+高リフレッシュレートの製品が多い
+</td>
+
+<td>
+テレビ放送向けの機能が多い
+</td>
+</tr>
+
+<tr>
+<td>
+DisplayPortなどPC向け端子を搭載することがある
+</td>
+
+<td>
+テレビ放送用チューナーを搭載することがある
+</td>
+</tr>
+
+</table>
+
+<p>
+
+PCでゲームや3DCGをする場合は、
+
+<strong>PC用モニター</strong>
+
+が使いやすいです。
+
+</p>
+
+</div>
+
+
+<!-- サイズ -->
+
+<div class="card">
+
+<h2>① モニターの「サイズ」</h2>
+
+<p>
+
+モニターの大きさは、
+
+<strong>インチ（型）</strong>
+
+で表します。
+
+</p>
+
+<div class="example">
+
+例えば、
+
+<strong>27インチ</strong>
+
+なら、
+
+画面の対角線の長さが約27インチです。
+
+</div>
+
+<table>
+
+<tr>
+<th>サイズ</th>
+<th>特徴</th>
+</tr>
+
+<tr>
+<td>21～24インチ</td>
+<td>小さめ。机を広く使える。</td>
+</tr>
+
+<tr>
+<td>27インチ</td>
+<td>大きすぎず小さすぎず、非常に使いやすい。</td>
+</tr>
+
+<tr>
+<td>31.5インチ前後</td>
+<td>大画面。3DCGや動画編集にも向く。</td>
+</tr>
+
+<tr>
+<td>40インチ以上</td>
+<td>かなり大きい。広い机が必要。</td>
+</tr>
+
+</table>
+
+<div class="good">
+
+今回のPCでは、
+
+<strong>27インチ前後</strong>
+
+が非常に使いやすいサイズです。
+
+</div>
+
+</div>
+
+
+<!-- 解像度 -->
+
+<div class="card">
+
+<h2>② 解像度とは？</h2>
+
+<p>
+
+解像度とは、
+
+<strong>画面を何個の小さな点で表示するか</strong>
+
+を表す数字です。
+
+</p>
+
+<p>
+
+例えば、
+
+<strong>1920 × 1080</strong>
+
+なら、
+
+横に1920個、
+
+縦に1080個の点があります。
+
+</p>
+
+<div class="point">
+
+<strong>
+
+1920 × 1080 ＝ 約207万画素
+
+</strong>
+
+</div>
+
+<p>
+
+この解像度は、
+
+<strong>フルHD（FHD）</strong>
+
+と呼ばれます。
+
+</p>
+
+</div>
+
+
+<!-- 解像度比較 -->
+
+<div class="card">
+
+<h2>解像度にはいろいろある</h2>
+
+<table>
+
+<tr>
+<th>呼び方</th>
+<th>解像度</th>
+<th>特徴</th>
+</tr>
+
+<tr>
+<td>HD</td>
+<td>1280 × 720</td>
+<td>現在のPCでは低め</td>
+</tr>
+
+<tr>
+<td>フルHD</td>
+<td>1920 × 1080</td>
+<td>一般的。ゲームにも使いやすい</td>
+</tr>
+
+<tr>
+<td>WQHD</td>
+<td>2560 × 1440</td>
+<td>フルHDよりかなり高精細</td>
+</tr>
+
+<tr>
+<td>4K UHD</td>
+<td>3840 × 2160</td>
+<td>非常に高精細</td>
+</tr>
+
+</table>
+
+<div class="good">
+
+<strong>
+
+3DCG・ゲーム制作・動画編集をするなら、
+
+WQHDは非常にバランスが良い解像度です。
+
+</strong>
+
+</div>
+
+</div>
+
+
+<!-- 4K -->
+
+<div class="card">
+
+<h2>4Kならもっと綺麗？</h2>
+
+<p>
+
+基本的には、
+
+<strong>4Kの方が細かいところまで表示できます。</strong>
+
+</p>
+
+<p>
+
+ただし、
+
+4Kになると、
+
+PC側もより多くの映像を計算する必要があります。
+
+</p>
+
+<div class="example">
+
+例えばゲームでは、
+
+<strong>
+
+フルHD → 比較的軽い
+
+<br>
+
+WQHD → 中間
+
+<br>
+
+4K → 非常に重い
+
+</strong>
+
+</div>
+
+<p>
+
+そのため、
+
+GPU性能とのバランスが重要です。
+
+</p>
+
+</div>
+
+
+<!-- リフレッシュレート -->
+
+<div class="card">
+
+<h2>③ リフレッシュレート（Hz）</h2>
+
+<p>
+
+少し難しそうな名前ですが、
+
+簡単にいうと、
+
+<strong>1秒間に画面を書き換えられる回数</strong>
+
+です。
+
+</p>
+
+<table>
+
+<tr>
+<th>リフレッシュレート</th>
+<th>1秒間に表示できる回数</th>
+</tr>
+
+<tr>
+<td>60Hz</td>
+<td>60回</td>
+</tr>
+
+<tr>
+<td>75Hz</td>
+<td>75回</td>
+</tr>
+
+<tr>
+<td>144Hz</td>
+<td>144回</td>
+</tr>
+
+<tr>
+<td>165Hz</td>
+<td>165回</td>
+</tr>
+
+<tr>
+<td>240Hz</td>
+<td>240回</td>
+</tr>
+
+</table>
+
+<div class="point">
+
+<strong>
+
+数字が大きいほど、
+
+動いている映像が滑らかに見えやすくなります。
+
+</strong>
+
+</div>
+
+</div>
+
+
+<!-- FPS -->
+
+<div class="card">
+
+<h2>FPSとHzの関係</h2>
+
+<p>
+
+ゲームなどでよく聞く、
+
+<strong>FPS</strong>
+
+とモニターのHzには関係があります。
+
+</p>
+
+<p>
+
+FPSは、
+
+<strong>GPUが1秒間に何枚の映像を作れるか</strong>
+
+という数字です。
+
+</p>
+
+<p>
+
+Hzは、
+
+<strong>モニターが1秒間に何回表示を更新できるか</strong>
+
+です。
+
+</p>
+
+<div class="example">
+
+例えば、
+
+GPUが120FPSを出していて、
+
+モニターが60Hzなら、
+
+モニター側は最大60回/秒しか更新できません。
+
+</div>
+
+<div class="good">
+
+<strong>
+
+ゲームでは、
+
+GPUの性能とモニターのHzを
+
+バランスよく選ぶことが大切です。
+
+</strong>
+
+</div>
+
+</div>
+
+
+<!-- 応答速度 -->
+
+<div class="card">
+
+<h2>④ 応答速度（ms）</h2>
+
+<p>
+
+応答速度は、
+
+<strong>
+
+画面の色が別の色へ変化するのにかかる時間
+
+</strong>
+
+の目安です。
+
+</p>
+
+<p>
+
+単位は、
+
+<strong>ms（ミリ秒）</strong>
+
+です。
+
+</p>
+
+<p>
+
+1msは、
+
+<strong>0.001秒</strong>
+
+です。
+
+</p>
+
+<table>
+
+<tr>
+<th>応答速度</th>
+<th>イメージ</th>
+</tr>
+
+<tr>
+<td>1ms</td>
+<td>非常に高速</td>
+</tr>
+
+<tr>
+<td>4ms</td>
+<td>高速</td>
+</tr>
+
+<tr>
+<td>8ms</td>
+<td>一般用途向け</td>
+</tr>
+
+</table>
+
+<div class="note">
+
+メーカーによって測定方法が異なるため、
+
+「1msと書いてあるから必ず完璧」
+
+とは限りません。
+
+</div>
+
+</div>
+
+
+<!-- パネル -->
+
+<div class="card">
+
+<h2>⑤ 液晶パネルの種類</h2>
+
+<p>
+
+モニターの中には、
+
+映像を表示するためのパネルがあります。
+
+</p>
+
+<p>
+
+代表的なものが、
+
+<strong>IPS・VA・TN・OLED</strong>
+
+です。
+
+</p>
+
+<table>
+
+<tr>
+<th>種類</th>
+<th>特徴</th>
+</tr>
+
+<tr>
+<td>IPS</td>
+<td>色が綺麗。視野角が広い。3DCG・写真・動画にも向く。</td>
+</tr>
+
+<tr>
+<td>VA</td>
+<td>黒を表現するのが得意。コントラストが高い。</td>
+</tr>
+
+<tr>
+<td>TN</td>
+<td>高速応答が得意。ただし色や視野角ではIPSに劣ることがある。</td>
+</tr>
+
+<tr>
+<td>OLED</td>
+<td>非常に高いコントラスト。黒を綺麗に表示できる。</td>
+</tr>
+
+</table>
+
+<div class="good">
+
+<strong>
+
+3DCG・写真・動画編集・ゲームを
+
+幅広くするなら、
+
+IPS系は非常に扱いやすい選択です。
+
+</strong>
+
+</div>
+
+</div>
+
+
+<!-- 色 -->
+
+<div class="card">
+
+<h2>⑥ 色の綺麗さ</h2>
+
+<p>
+
+モニターによって、
+
+同じ写真でも色の見え方が変わります。
+
+</p>
+
+<p>
+
+特に、
+
+<strong>3DCG・写真・動画編集</strong>
+
+では重要です。
+
+</p>
+
+<h3>sRGB</h3>
+
+<p>
+
+一般的なPCやWebで使われる色の範囲です。
+
+</p>
+
+<h3>DCI-P3</h3>
+
+<p>
+
+映像制作などで使われる、
+
+より広い色域です。
+
+</p>
+
+<h3>Adobe RGB</h3>
+
+<p>
+
+写真や印刷などで重要になる色域です。
+
+</p>
+
+<div class="point">
+
+<strong>
+
+数字が大きいだけで必ず「綺麗」になるわけではありません。
+
+用途に合った色域が重要です。
+
+</strong>
+
+</div>
+
+</div>
+
+
+<!-- HDR -->
+
+<div class="card">
+
+<h2>⑦ HDRって何？</h2>
+
+<p>
+
+HDRは、
+
+<strong>High Dynamic Range</strong>
+
+の略です。
+
+</p>
+
+<p>
+
+簡単にいうと、
+
+<strong>
+
+明るい部分から暗い部分まで、
+
+より広い範囲を表現する技術
+
+</strong>
+
+です。
+
+</p>
+
+<div class="example">
+
+例えばゲームで、
+
+「太陽のような非常に明るい場所」
+
+と
+
+「暗い洞窟」
+
+を同時に表示するとき、
+
+HDR対応モニターなら、
+
+明暗の差をより自然に表現できます。
+
+</div>
+
+</div>
+
+
+<!-- VRR -->
+
+<div class="card">
+
+<h2>⑧ FreeSync・G-SYNCとは？</h2>
+
+<p>
+
+ゲームでは、
+
+GPUが映像を作る速度と、
+
+モニターが画面を更新するタイミングが
+
+合わないことがあります。
+
+</p>
+
+<p>
+
+すると、
+
+画面が途中でズレて見える
+
+<strong>ティアリング</strong>
+
+などが起きる場合があります。
+
+</p>
+
+<p>
+
+これを抑える技術として、
+
+<strong>VRR（可変リフレッシュレート）</strong>
+
+があります。
+
+</p>
+
+<table>
+
+<tr>
+<th>技術</th>
+<th>主な関連</th>
+</tr>
+
+<tr>
+<td>FreeSync</td>
+<td>AMD</td>
+</tr>
+
+<tr>
+<td>G-SYNC</td>
+<td>NVIDIA</td>
+</tr>
+
+</table>
+
+<div class="good">
+
+今回のGPU候補は、
+
+<strong>NVIDIA GeForce RTX 4070</strong>
+
+なので、
+
+対応モニターを選ぶときは、
+
+<strong>G-SYNC Compatible</strong>
+
+などの対応状況を確認すると安心です。
+
+</div>
+
+</div>
+
+
+<!-- 端子 -->
+
+<div class="card">
+
+<h2>⑨ モニターの端子</h2>
+
+<p>
+
+モニターとPCをつなぐために、
+
+いくつかの端子があります。
+
+</p>
+
+<table>
+
+<tr>
+<th>端子</th>
+<th>特徴</th>
+</tr>
+
+<tr>
+<td>DisplayPort</td>
+<td>PC向け。高リフレッシュレートや高解像度に対応しやすい。</td>
+</tr>
+
+<tr>
+<td>HDMI</td>
+<td>PC・ゲーム機・テレビなど幅広く使われる。</td>
+</tr>
+
+<tr>
+<td>USB-C</td>
+<td>映像・データ・電力を1本で扱える場合がある。</td>
+</tr>
+
+</table>
+
+<div class="good">
+
+今回のPCでは、
+
+<strong>DisplayPort</strong>
+
+をメイン接続にするのがおすすめです。
+
+</div>
+
+</div>
+
+
+<!-- DisplayPort -->
+
+<div class="card">
+
+<h2>DisplayPort 1.4とは？</h2>
+
+<p>
+
+DisplayPortには、
+
+<strong>バージョン</strong>
+
+があります。
+
+</p>
+
+<p>
+
+今回用意する予定なのが、
+
+<strong>DisplayPort 1.4ケーブル</strong>
+
+です。
+
+</p>
+
+<div class="point">
+
+<strong>
+
+DisplayPort 1.4
+
+＝
+
+PCとモニターを接続するための映像ケーブル規格の一つ
+
+</strong>
+
+</div>
+
+<p>
+
+ただし、
+
+ケーブルだけで性能が決まるわけではありません。
+
+</p>
+
+<p>
+
+<strong>
+
+GPU・モニター・ケーブルの3つすべてが、
+
+目的の解像度・Hzに対応している必要があります。
+
+</strong>
+
+</p>
+
+</div>
+
+
+<!-- HDMI -->
+
+<div class="card">
+
+<h2>HDMIケーブルも用意する</h2>
+
+<p>
+
+HDMIも非常に一般的な映像端子です。
+
+</p>
+
+<p>
+
+PCだけでなく、
+
+ゲーム機やテレビなどにも使用されています。
+
+</p>
+
+<div class="good">
+
+<strong>
+
+DisplayPortとHDMIを両方用意しておくと、
+
+機器を接続するときに便利です。
+
+</strong>
+
+</div>
+
+</div>
+
+
+<!-- モニターアーム -->
+
+<div class="card">
+
+<h2>⑩ モニターアームとは？</h2>
+
+<p>
+
+モニターの台座を外して、
+
+机に固定して使うためのアームです。
+
+</p>
+
+<div class="diagram">
+
+<div class="monitor">
+
+PCの映像
+
+</div>
+
+<div class="monitor-stand"></div>
+
+<div class="monitor-base"></div>
+
+</div>
+
+<p>
+
+モニターアームを使うと、
+
+</p>
+
+<ul>
+
+<li>高さを調整できる</li>
+
+<li>前後に動かせる</li>
+
+<li>左右に向きを変えられる</li>
+
+<li>縦向きに回転できる製品もある</li>
+
+<li>机の上を広く使える</li>
+
+</ul>
+
+<p>
+
+などのメリットがあります。
+
+</p>
+
+</div>
+
+
+<!-- VESA -->
+
+<div class="card">
+
+<h2>VESAマウントとは？</h2>
+
+<p>
+
+モニターアームを取り付けるには、
+
+モニター側に
+
+<strong>VESA規格</strong>
+
+の取り付け穴が必要です。
+
+</p>
+
+<p>
+
+よくあるのが、
+
+<strong>100 × 100mm</strong>
+
+です。
+
+</p>
+
+<div class="point">
+
+<strong>
+
+モニターアームを買う前に、
+
+モニターがVESA対応か必ず確認します。
+
+</strong>
+
+</div>
+
+</div>
+
+
+<!-- サブモニター -->
+
+<div class="card">
+
+<h2>⑪ サブモニター</h2>
+
+<p>
+
+モニターを2台以上使うこともできます。
+
+</p>
+
+<div class="diagram">
+
+<div class="box">
+
+<strong>メインモニター</strong>
+
+<br>
+
+Blender・ゲーム・動画編集
+
+</div>
+
+<div class="box">
+
+<strong>サブモニター</strong>
+
+<br>
+
+資料・ブラウザ・Discord・設定画面など
+
+</div>
+
+</div>
+
+<p>
+
+例えば、
+
+Blenderをメインモニターに表示しながら、
+
+サブモニターで資料を表示できます。
+
+</p>
+
+<div class="good">
+
+<strong>
+
+3DCG・プログラミング・動画編集では、
+
+2画面構成が非常に便利です。
+
+</strong>
+
+</div>
+
+</div>
+
+
+<!-- サイズと解像度 -->
+
+<div class="card">
+
+<h2>27インチならWQHDがおすすめな理由</h2>
+
+<p>
+
+27インチでフルHDを使うこともできますが、
+
+WQHDにすると、
+
+画面の広さと文字・画像の細かさのバランスが良くなります。
+
+</p>
+
+<table>
+
+<tr>
+<th>27インチ</th>
+<th>特徴</th>
+</tr>
+
+<tr>
+<td>フルHD</td>
+<td>比較的軽い。価格を抑えやすい。</td>
+</tr>
+
+<tr>
+<td>WQHD</td>
+<td>高精細で作業領域も広い。バランスが良い。</td>
+</tr>
+
+<tr>
+<td>4K</td>
+<td>非常に高精細。ただしGPUへの負荷も高くなる。</td>
+</tr>
+
+</table>
+
+<div class="good">
+
+今回のような、
+
+<strong>
+
+3DCG・ゲーム制作・動画編集・ゲーム
+
+</strong>
+
+という用途では、
+
+<strong>27インチWQHD</strong>
+
+が非常に使いやすい構成です。
+
+</div>
+
+</div>
+
+
+<!-- 今回のGPU -->
+
+<div class="card">
+
+<h2>今回のGPUとの組み合わせ</h2>
+
+<p>
+
+今回のGPU候補は、
+
+<strong>NVIDIA GeForce RTX 4070</strong>
+
+です。
+
+</p>
+
+<p>
+
+RTX 4070クラスなら、
+
+WQHDの高リフレッシュレートモニターとの組み合わせを
+
+検討しやすくなります。
+
+</p>
+
+<div class="point">
+
+<strong>
+
+GPU：
+
+RTX 4070
+
+<br><br>
+
+モニター：
+
+27インチ・WQHD・高リフレッシュレート
+
+<br><br>
+
+という組み合わせを基本方針にします。
+
+</strong>
+
+</div>
+
+</div>
+
+
+<!-- ASUS -->
+
+<div class="card">
+
+<h2>今回の採用候補</h2>
+
+<p>
+
+以前の構成では、
+
+<strong>ASUS TUF Gaming VG27AQ3A</strong>
+
+を候補にしています。
+
+</p>
+
+<table>
+
+<tr>
+<th>項目</th>
+<th>候補</th>
+</tr>
+
+<tr>
+<td>メーカー</td>
+<td>ASUS</td>
+</tr>
+
+<tr>
+<td>シリーズ</td>
+<td>TUF Gaming</td>
+</tr>
+
+<tr>
+<td>用途</td>
+<td>ゲーム・3DCG・動画編集・一般作業</td>
+</tr>
+
+<tr>
+<td>サイズ</td>
+<td>27インチクラス</td>
+</tr>
+
+<tr>
+<td>解像度</td>
+<td>WQHDクラス</td>
+</tr>
+
+<tr>
+<td>接続</td>
+<td>DisplayPort / HDMI</td>
+</tr>
+
+</table>
+
+<div class="note">
+
+<strong>
+
+実際に購入するときは、
+
+その時点の販売ページで、
+
+解像度・Hz・端子・VESA対応・付属ケーブルなどの仕様を確認します。
+
+</strong>
+
+</div>
+
+</div>
+
+
+<!-- モニター選び -->
+
+<div class="card">
+
+<h2>モニターを選ぶときに見る場所</h2>
+
+<ol>
+
+<li>画面サイズ</li>
+
+<li>解像度</li>
+
+<li>リフレッシュレート</li>
+
+<li>応答速度</li>
+
+<li>パネル方式</li>
+
+<li>色域</li>
+
+<li>HDR</li>
+
+<li>VRR対応</li>
+
+<li>DisplayPort / HDMIなどの端子</li>
+
+<li>VESA対応</li>
+
+<li>高さ調整</li>
+
+<li>モニターアーム対応</li>
+
+</ol>
+
+<div class="point">
+
+<strong>
+
+「一番数字が大きいモニターを買えばいい」
+
+というわけではありません。
+
+PCのGPU性能と用途に合わせることが大切です。
+
+</strong>
+
+</div>
+
+</div>
+
+
+<!-- 初心者勘違い -->
+
+<div class="card">
+
+<h2>初心者が勘違いしやすいこと</h2>
+
+<table>
+
+<tr>
+<th>勘違い</th>
+<th>正しくは</th>
+</tr>
+
+<tr>
+<td>4Kなら必ず一番いい</td>
+<td>GPUへの負荷も高くなる。用途によってWQHDなどが適している。</td>
+</tr>
+
+<tr>
+<td>Hzが高ければゲームが必ず速くなる</td>
+<td>表示が滑らかになりやすいが、GPU側のFPSも重要。</td>
+</tr>
+
+<tr>
+<td>1msなら絶対に最高</td>
+<td>測定条件なども確認する必要がある。</td>
+</tr>
+
+<tr>
+<td>HDMIなら全部同じ</td>
+<td>HDMIにもバージョンや対応帯域の違いがある。</td>
+</tr>
+
+<tr>
+<td>DisplayPortなら何でも4K高Hzで動く</td>
+<td>GPU・モニター・ケーブルすべての対応が必要。</td>
+</tr>
+
+<tr>
+<td>モニターアームはどのモニターでも付く</td>
+<td>VESA対応などを確認する必要がある。</td>
+</tr>
+
+</table>
+
+</div>
+
+
+<!-- まとめ -->
+
+<div class="card">
+
+<h2>今回のPCにおすすめする方向性</h2>
+
+<table>
+
+<tr>
+<th>項目</th>
+<th>おすすめ</th>
+</tr>
+
+<tr>
+<td>サイズ</td>
+<td>27インチ</td>
+</tr>
+
+<tr>
+<td>解像度</td>
+<td>WQHD（2560×1440）</td>
+</tr>
+
+<tr>
+<td>リフレッシュレート</td>
+<td>144Hz～180Hz程度を目安</td>
+</tr>
+
+<tr>
+<td>パネル</td>
+<td>IPS系を優先</td>
+</tr>
+
+<tr>
+<td>VRR</td>
+<td>FreeSync / G-SYNC Compatibleなど</td>
+</tr>
+
+<tr>
+<td>接続</td>
+<td>DisplayPortをメインに使用</td>
+</tr>
+
+<tr>
+<td>サブ接続</td>
+<td>HDMIも用意</td>
+</tr>
+
+<tr>
+<td>モニターアーム</td>
+<td>VESA対応を確認</td>
+</tr>
+
+<tr>
+<td>色</td>
+<td>PC・周辺機器と合わせて白または黒</td>
+</tr>
+
+</table>
+
+</div>
+
+
+<!-- 最後 -->
+
+<div class="card">
+
+<h2>これだけ覚えておけばOK</h2>
+
+<p class="big">
+
+<strong>
+
+モニターは「PCが作った映像を見るための画面」。
+
+</strong>
+
+</p>
+
+<p>
+
+モニターを選ぶときは、
+
+単純に「大きい」「綺麗」だけを見るのではなく、
+
+</p>
+
+<ul>
+
+<li>画面サイズ</li>
+
+<li>解像度</li>
+
+<li>Hz</li>
+
+<li>応答速度</li>
+
+<li>パネル</li>
+
+<li>色</li>
+
+<li>HDR</li>
+
+<li>VRR</li>
+
+<li>端子</li>
+
+<li>VESA</li>
+
+</ul>
+
+<p>
+
+などを確認します。
+
+</p>
+
+<div class="good">
+
+<strong>
+
+今回のPCでは、
+
+RTX 4070を活かせる
+
+「27インチ・WQHD・高リフレッシュレート」
+
+を基本方針にします。
+
+</strong>
+
+</div>
+
+</div>
+
+
+</div>
+
+
+<footer>
+
+自作PC構成解説｜モニター編
+
+</footer>
+
+
+</body>
+</html>
